@@ -1,0 +1,10 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "Metal/metalgrate011b"
+	"$basetexture2" "Nature/underworld_lava001"	
+	"%tooltexture" "Metal/metalgrate011b"
+	"$blendmodulatetexture" "Nature/snowwall_blendmask"
+	
+	"$surfaceprop" "metal"
+	"%keywords" "tf"
+}

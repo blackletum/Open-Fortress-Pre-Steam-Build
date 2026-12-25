@@ -1,0 +1,111 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"0"
+		{
+			"weaponname"	"tf_weaponname_rocketlauncher_dm"
+			"Model"		""
+		}
+		"1"
+		{
+			"weaponname"	"tf_weaponname_nailgun"
+			"Model"		""
+		}
+		"2"
+		{
+			"weaponname"	"tf_weaponname_supershotgun"
+			"Model"		""
+		}
+		"3"
+		{
+			"weaponname"	"tf_weaponname_revolver_mercenary"
+			"Model"		""
+		}
+		"4"
+		{
+			"weaponname"	"tf_weaponname_shotgun"
+			"Model"		""
+		}
+		"5"
+		{
+			"weaponname"	"tf_weaponname_railgun"
+			"Model"		""
+		}
+		"6"
+		{
+			"weaponname"	"tf_weaponname_supershotgun"
+			"Model"		""
+		}
+		"7"
+		{
+			"weaponname"	"tf_weaponname_nailgun"
+			"Model"		""
+		}
+		"8"
+		{
+			"weaponname"	"tf_weaponname_revolver_mercenary"
+			"Model"		""
+		}
+		"9"
+		{
+			"weaponname"	"tf_weaponname_shotgun"
+			"Model"		""
+		}
+		"10"
+		{
+			"weaponname"	"tf_weaponname_railgun"
+			"Model"		""
+		}
+		"11"
+		{
+			"weaponname"	"tf_weaponname_tommygun"
+			"Model"		""
+		}
+		"12"
+		{
+			"weaponname"	"tf_weaponname_tommygun"
+			"Model"		""
+		}
+		"13"
+		{
+			"weaponname"	"tf_weaponname_flamethrower_mercenary"
+			"Model"		""
+		}
+		"14"
+		{
+			"weaponname"	"tf_weaponname_flamethrower_mercenary"
+			"Model"		""
+		}
+		"15"
+		{
+			"weaponname"	"tf_weaponname_grenadelauncher_mercenary"
+			"Model"		""
+		}
+		"16"
+		{
+			"weaponname"	"tf_weaponname_grenadelauncher_mercenary"
+			"Model"		""
+		}
+		"17"
+		{
+			"weaponname"	"tf_weaponname_dynamite_bundle"
+			"Model"		""
+		}
+		"18"
+		{
+			"weaponname"	"tf_weaponname_dynamite_bundle"
+			"Model"		""
+		}
+		"19"
+		{
+			"weaponname"	"tf_weaponname_tommygun"
+			"Model"		""
+		}
+		"20"
+		{
+			"weaponname"	"tf_weaponname_tommygun"
+			"Model"		""
+		}
+	}
+}

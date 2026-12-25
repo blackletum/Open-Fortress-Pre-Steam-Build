@@ -1,0 +1,6 @@
+"unLitGeneric"
+{
+	"$basetexture" "models/props_moonbase/grate_melted_02"
+
+	$translucent 1
+}

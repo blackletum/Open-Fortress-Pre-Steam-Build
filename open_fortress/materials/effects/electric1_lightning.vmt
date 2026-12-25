@@ -1,0 +1,15 @@
+"UnlitGeneric"
+{
+	"$basetexture" "Effects/electric1_solid"
+	"$envmapmask" "effects/electric1_lightning_glow"
+	"$envmap" "effects/electro_beam_glow"	//  To whoever reads this, let it be known this VMT stands as a momument to what hacky bullshit in Source is capable of
+	"$envmaptint" "[1 1 1]"
+	"$additive" "1"
+	"$vertexcolor"		1
+	"$vertexalpha"		1
+	"$nofog" 1
+
+}
+
+
+

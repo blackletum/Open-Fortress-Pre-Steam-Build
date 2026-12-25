@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "tile/dinertile007"
+        "$surfacetexture" "tile"
+	"%keywords" "tf"
+}

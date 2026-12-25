@@ -1,0 +1,2317 @@
+//
+// VOL_NORM		1.0f
+//
+//-----------------------------------------------------------------------------
+// common attenuation values
+//-----------------------------------------------------------------------------
+//
+// DON'T USE THESE - USE SNDLVL_ INSTEAD!!!
+//	ATTN_NONE		0.0f	
+//	ATTN_NORM		0.8f
+//	ATTN_IDLE		2.0f
+//	ATTN_STATIC		1.25f 
+//	ATTN_RICOCHET	1.5f
+//	ATTN_GUNFIRE	0.27f
+//
+//	SNDLVL_NONE		= 0,
+//	SNDLVL_25dB		= 25,
+//	SNDLVL_30dB		= 30,
+//	SNDLVL_35dB		= 35,
+//	SNDLVL_40dB		= 40,
+//	SNDLVL_45dB		= 45,
+//	SNDLVL_50dB		= 50,	= 3.9
+//	SNDLVL_55dB		= 55,	= 3.0
+//	SNDLVL_IDLE		= 60,	= 2.0
+//	SNDLVL_TALKING		= 60,	= 2.0
+//	SNDLVL_60dB		= 60,	= 2.0
+//	SNDLVL_65dB		= 65,	= 1.5
+//	SNDLVL_STATIC		= 66,	= 1.25
+//	SNDLVL_70dB		= 70,	= 1.0
+//	SNDLVL_NORM		= 75,
+//	SNDLVL_75dB		= 75,	= 0.8
+//	SNDLVL_80dB		= 80,	= 0.7
+//	SNDLVL_85dB		= 85,	= 0.6
+//	SNDLVL_90dB		= 90,	= 0.5
+//	SNDLVL_140dB		= 95,
+//	SNDLVL_100dB	= 100,	= 0.4
+//	SNDLVL_105dB	= 105,
+//	SNDLVL_120dB	= 120,
+//	SNDLVL_130dB	= 130,
+//	SNDLVL_GUNFIRE	= 140, = 0.27
+//	SNDLVL_140dB	= 140,	= 0.2
+//	SNDLVL_150dB	= 150,	= 0.2
+//
+
+
+/////////////////////////////////////////////
+// Vigilante from Fistful of Frags
+/////////////////////////////////////////////
+
+"Vigilante.FragsLeft1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft1_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft1_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft1_3.mp3"
+	}
+}
+
+"Vigilante.FragsLeft2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft2_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft2_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft2_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft2_4.mp3"
+	}
+}
+
+"Vigilante.FragsLeft3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft3_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft3_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft3_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft3_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft3_5.mp3"
+	}
+}
+
+"Vigilante.FragsLeft4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft4_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft4_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft4_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft4_4.mp3"
+	}
+}
+
+"Vigilante.FragsLeft5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft5_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft5_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft5_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft5_4.mp3"
+	}
+}
+
+"Vigilante.FragsLeft10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft10_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft10_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_fragsleft10_3.mp3"
+	}
+}
+
+"Vigilante.CountDown1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_1.mp3"
+}
+"Vigilante.CountDown2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_2.mp3"
+}
+"Vigilante.CountDown3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_3.mp3"
+}
+"Vigilante.CountDown4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_4.mp3"
+}
+"Vigilante.CountDown5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_5.mp3"
+}
+"Vigilante.CountDown6"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_6.mp3"
+}
+"Vigilante.CountDown7"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_7.mp3"
+}
+"Vigilante.CountDown8"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_8.mp3"
+}
+"Vigilante.CountDown9"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_9.mp3"
+}
+"Vigilante.CountDown10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_10.mp3"
+}
+
+"Vigilante.RoundEnds1seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_1.mp3"
+}
+
+"Vigilante.RoundEnds2seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_2.mp3"
+}
+
+"Vigilante.RoundEnds30seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_30secs_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_30secs_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_30secs_3.mp3"
+	}
+}
+
+"Vigilante.RoundEnds3seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_3.mp3"
+}
+
+"Vigilante.RoundEnds4seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_4.mp3"
+}
+
+"Vigilante.RoundEnds5seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_vigilante/vigilante_countdown_5.mp3"
+}
+
+"Vigilante.RoundEnds5minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_5mins_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_5mins_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_5mins_3.mp3"
+	}
+}
+
+"Vigilante.RoundEnds60seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_1min_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_1min_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_timeleft_1min_3.mp3"
+	}
+}
+
+"Vigilante.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_1.mp3"
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_2.mp3"
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_3.mp3"
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_4.mp3"
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_5.mp3"
+	"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_6.mp3"
+	}
+}
+
+"Vigilante.DMRoundPrepare"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_preparetofight_7.mp3"
+	}
+}
+
+"Vigilante.DMRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_go_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_go_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_go_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_go_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_roundstart_go_5.mp3"
+	}
+}
+
+"Vigilante.PowerupsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_incoming_3.mp3"
+	}
+}
+
+"Vigilante.PowerupsSpawned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_3.mp3"
+	}
+}
+
+"Vigilante.GIBIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_incoming_2.mp3"
+	}
+}
+
+"Vigilante.GIBTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.GIBDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_dropped_3.mp3"
+	}
+}
+
+"Vigilante.GIBSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_spawn_2.mp3"
+	}
+}
+
+"Vigilante.GIBTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_gib_acquired_enemy_2.mp3"
+	}
+}
+
+"Vigilante.QuadIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_incoming_3.mp3"
+	}
+}
+
+"Vigilante.QuadSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_spawn_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_spawn_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_spawn_5.mp3"
+	}
+}
+
+"Vigilante.QuadDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_dropped_3.mp3"
+	}
+}
+
+"Vigilante.QuadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_enemy_4.mp3"
+	}
+}
+
+"Vigilante.QuadTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerweapon_quadlauncher_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.Generic"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_3.mp3"
+	}
+}
+
+"Vigilante.GenericDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_vigilante/vigilante_ctf_flagdropped_4.mp3"
+}
+
+"Vigilante.GenericTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_acquired_enemy_placeholder_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_acquired_enemy_placeholder_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_acquired_enemy_placeholder_3.mp3"
+	}
+}
+
+"Vigilante.GenericTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_generic_spawn_3.mp3"
+	}
+}
+
+"Vigilante.Berserk"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_spawn_3.mp3"
+	}
+}
+
+"Vigilante.BerserkIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_incoming_3.mp3"
+	}
+}
+
+"Vigilante.BerserkDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_dropped_3.mp3"
+	}
+}
+
+"Vigilante.BerserkTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_enemy_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_enemy_5.mp3"
+	}
+}
+
+"Vigilante.BerserkTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_berserk_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.CritsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_incoming_3.mp3"
+	}
+}
+
+"Vigilante.Crits"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_spawn_7.mp3"
+	}
+}
+
+"Vigilante.CritsDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_dropped_3.mp3"
+	}
+}
+
+"Vigilante.CritTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_enemy_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_enemy_5.mp3"
+	}
+}
+
+"Vigilante.CritTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_crit_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.Shield"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_spawn_3.mp3"
+	}
+}
+
+"Vigilante.ShieldIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_incoming_3.mp3"
+	}
+}
+
+"Vigilante.ShieldDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_dropped_3.mp3"
+	}
+}
+
+"Vigilante.ShieldTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_enemy_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_enemy_5.mp3"
+	}
+}
+
+"Vigilante.ShieldTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_player_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_shield_acquired_player_4.mp3"
+	}
+}
+
+"Vigilante.Haste"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_spawn_3.mp3"
+	}
+}
+
+"Vigilante.HasteIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_incoming_3.mp3"
+	}
+}
+
+"Vigilante.HasteDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_dropped_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_dropped_4.mp3"
+	}
+}
+
+"Vigilante.HasteTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_enemy_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_enemy_5.mp3"
+	}
+}
+
+"Vigilante.HasteTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_haste_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.Invisibility"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_spawn_3.mp3"
+	}
+}
+
+"Vigilante.InvisibilityIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_incoming_3.mp3"
+	}
+}
+
+"Vigilante.InvisibilityDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_dropped_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_dropped_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_dropped_3.mp3"
+	}
+}
+
+"Vigilante.InvisibilityTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_enemy_3.mp3"
+	}
+}
+
+"Vigilante.InvisibilityTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_invisibility_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.Megahealth"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_spawn_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_spawn_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_spawn_3.mp3"
+	}
+}
+
+"Vigilante.MegahealthIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_incoming_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_incoming_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_incoming_3.mp3"
+	}
+}
+
+"Vigilante.MegahealthTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_enemy_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_enemy_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_enemy_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_enemy_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_enemy_5.mp3"
+	}
+}
+
+"Vigilante.MegahealthTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_player_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_player_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_powerup_megahealth_acquired_player_3.mp3"
+	}
+}
+
+"Vigilante.IsDominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_8.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_9.mp3"
+	}
+}
+
+"Vigilante.GotDominated"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_8.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_9.mp3"
+	}
+}
+
+"Vigilante.Dominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_8.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_dominating_9.mp3"
+	}
+}
+
+"Vigilante.Excellent"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_excellent_6.mp3"
+	}
+}
+
+"Vigilante.HolyShit"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_holyshit_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_holyshit_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_holyshit_3.mp3"
+	}
+}
+
+"Vigilante.Headshot"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_headshot_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_headshot_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_headshot_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_headshot_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_headshot_5.mp3"
+	}
+}
+
+"Vigilante.Kamikaze"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_kamikaze_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_kamikaze_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_kamikaze_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_kamikaze_4.mp3"
+	}
+}
+
+"Vigilante.Perforated"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_telefrag_7.mp3"
+	}
+}
+
+"Vigilante.Perfect"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_perfect_7.mp3"
+	}
+}
+
+"Vigilante.MultiKill"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_multikill_8.mp3"
+	}
+}
+
+"Vigilante.KillingSpree"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_killingspree_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_killingspree_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_killingspree_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_killingspree_4.mp3"
+	}
+}
+
+"Vigilante.UltraKill"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_ultrakill_6.mp3"
+	}
+}
+
+"Vigilante.Rampage"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_rampage_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_rampage_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_rampage_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_rampage_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_rampage_5.mp3"
+	}
+}
+
+"Vigilante.Unstoppable"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_unstoppable_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_unstoppable_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_unstoppable_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_unstoppable_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_unstoppable_5.mp3"
+	}
+}
+
+"Vigilante.GodLike"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_godlike_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_godlike_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_godlike_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_godlike_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_godlike_5.mp3"
+	}
+}
+
+"Vigilante.PowerupMassacre"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_powerupmassacre_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_powerupmassacre_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_powerupmassacre_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_powerupmassacre_4.mp3"
+	}
+}
+
+"Vigilante.ShowStopper"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_showstopper_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_showstopper_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_showstopper_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_showstopper_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_showstopper_5.mp3"
+	}
+}
+
+"Vigilante.Denied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_denied_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_denied_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_denied_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_denied_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_denied_5.mp3"
+	}
+}
+
+"Vigilante.PartyBreaker"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_partybreaker_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_partybreaker_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_partybreaker_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_partybreaker_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_partybreaker_5.mp3"
+	}
+}
+
+"Vigilante.Humiliation"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_8.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_9.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_10.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_11.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_humiliation_12.mp3"
+	}
+}
+
+"Vigilante.Impressive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_impressive_6.mp3"
+	}
+}
+
+"Vigilante.FirstBlood"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_firstblood_6.mp3"
+	}
+}
+
+"Vigilante.Midair"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_midair_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_midair_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_midair_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_midair_4.mp3"
+	}
+
+}
+
+"Vigilante.GotRevenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_7.mp3"
+	}
+}
+
+"Vigilante.Revenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_medal_revenge_7.mp3"
+	}
+}
+
+"Vigilante.DM.LeadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_player_takelead_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_takelead_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_takelead_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_takelead_4.mp3"
+	}
+}
+
+"Vigilante.DM.LeadLost"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_player_lostlead_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_lostlead_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_lostlead_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_lostlead_4.mp3"
+	}
+}
+
+"Vigilante.DM.LeadTied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_player_leadtied_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_leadtied_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_leadtied_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_leadtied_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_player_leadtied_5.mp3"
+	}
+}
+
+"Vigilante.DM.YourTeamTookLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_team_takelead_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_takelead_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_takelead_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_takelead_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_takelead_5.mp3"
+	}
+}
+
+"Vigilante.DM.YourTeamLostLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_team_lostlead_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_lostlead_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_lostlead_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_lostlead_4.mp3"
+	}
+}
+
+"Vigilante.DM.YourTeamTiedLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_team_leadtied_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_leadtied_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_leadtied_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_team_leadtied_4.mp3"
+	}
+}
+
+"Vigilante.AM_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	
+	"soundlevel"		"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_lastman_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_lastman_2.mp3"
+	}
+}
+
+"Vigilante.Inf_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	
+	"soundlevel"		"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_lastman_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_lastman_2.mp3"
+	}
+}
+
+"Vigilante.LastManWon"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_3.mp3"
+	}
+}
+
+"Vigilante.InfRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_roundstart_6.mp3"
+	}
+}
+
+"Vigilante.SurvivorsWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_survivorvictory_3.mp3"
+	}
+}
+
+"Vigilante.ZombiesWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_infection_zombievictory_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_zombievictory_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_infection_zombievictory_3.mp3"
+	}
+}
+
+"Vigilante.3Wave" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_3wave_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_3wave_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_3wave_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_3wave_4.mp3"
+	}
+}
+
+"Vigilante.CTF" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_ctf_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_ctf_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_ctf_3.mp3"
+	}
+}
+
+"Vigilante.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_deathmatch_6.mp3"
+	}
+}
+
+"Vigilante.Duel" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_duel_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_duel_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_duel_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_duel_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_duel_5.mp3"
+	}
+}
+
+"Vigilante.Infection" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_infection_7.mp3"
+	}
+}
+
+"Vigilante.Instagib" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_7.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_instagib_8.mp3"
+	}
+}
+
+"Vigilante.LastManStanding" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_lms_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_lms_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_lms_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_lms_4.mp3"
+	}
+}
+
+"Vigilante.PlayerDestruction" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_pd_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_pd_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_pd_3.mp3"
+	}
+}
+
+"Vigilante.Push" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_5.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_6.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_push_7.mp3"
+	}
+}
+
+"Vigilante.TDM" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_mode_tdm_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_tdm_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_tdm_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_mode_tdm_4.mp3"
+	}
+}
+
+
+
+// CTF/Invade
+
+"Vigilante.CaptureFlag.EnemyCaptured" // Enemy has Capped
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemycapturedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemycapturedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemycapturedflag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemycapturedflag_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemycapturedflag_5.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.EnemyDropped" // Enemy Dropped the flag
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_3.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.TeamReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_4.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemytakenflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemytakenflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemytakenflag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemytakenflag_4.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.TeamCaptured"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_5.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.TeamCapturedExcited" // Used for... Mannpower??
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_4.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamcapturedflag_5.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.TeamDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_3.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_4.mp3"
+	}
+}
+
+"Vigilante.CaptureFlag.TeamStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamtakenflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamtakenflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamtakenflag_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamtakenflag_4.mp3"
+	}
+}
+
+"Vigilante.Resource.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamdroppedflag_3.mp3"
+	}
+}
+
+"Vigilante.Resource.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_3.mp3"
+	}
+}
+ 
+"Vigilante.Resource.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_3.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemyflagreturned_4.mp3"
+	}
+}
+
+"Vigilante.Resource.TeamDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_enemydroppedflag_3.mp3"
+	}
+}
+
+"Vigilante.Resource.TeamStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_push_balltaken_3.mp3"
+	}
+}
+
+"Vigilante.Resource.TeamReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamflagreturned_1.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamflagreturned_2.mp3"
+		"wave"			")vo/announcer_vigilante/vigilante_ctf_teamflagreturned_3.mp3"
+	}
+}
+
+// Misc
+
+"Vigilante.Laugh"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_140dB"
+	"rndwave"
+	{
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_1.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_2.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_3.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_4.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_5.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_laugh_6.mp3"
+	}
+}
+
+"Vigilante.Game.YourTeamWon"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"	"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_1.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_2.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_3.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_4.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_5.mp3"		
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_6.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_7.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_8.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_9.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_victory_10.mp3"
+	}
+}
+
+"Vigilante.Game.YourTeamLost"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"	"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_failure_1.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_failure_2.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_failure_3.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_failure_4.mp3"
+		"wave"		")vo/announcer_vigilante/vigilante_matchresult_failure_5.mp3"
+	}
+}
+
+

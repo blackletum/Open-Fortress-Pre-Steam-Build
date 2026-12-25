@@ -1,0 +1,12 @@
+"WorldVertexTransition"
+{
+	"$basetexture2" "Concrete/concretefloor007_harbor"
+	"$basetexture" "Concrete/concretefloor007b"
+	"$bumpmap2" "concrete/concretefloor007b_height-ssbump"
+	"%tooltexture" "Nature/blendgroundtogravel001_tooltexture"
+	"$blendmodulatetexture" "Concrete/concretefloor007b_blendmask"
+	"%keywords" "tf"
+	"$surfaceprop" "dirt"
+
+
+}

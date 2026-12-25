@@ -1,0 +1,12 @@
+UnlitGeneric
+{
+	$basetexture _rt_FullFrameAFB
+//	$vertexcolor 1
+//	$vertexalpha 1
+	$translucent 1
+	$ignorez 1
+	$nocull 1
+//	$additive 1
+//	$color2 "{ 255 0 255}"
+}
+

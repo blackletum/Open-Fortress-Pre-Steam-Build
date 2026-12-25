@@ -1,0 +1,26 @@
+"announcers"
+{
+	"name" "Announcer"
+	"game_sounds"	"scripts/game_sounds_announcer.txt"
+	
+	"gamemodes"
+	{
+		"CTF"      "1"
+		"CP"       "1"
+		"PL"       "1"
+		"ARENA"    "1"
+		"MVM"      "1"
+		"RD"       "1"
+		"PASSTIME" "1"
+		"PD"       "1"
+		"ESC"      "0"
+		"DM"       "1"
+		"TDM"      "1"
+		"DOM"      "1"
+		"GG"       "1"
+		"3WAVE"    "1"
+		"INF"      "1"
+		"JUG"      "1"
+		"DUEL"     "1"
+	}
+}

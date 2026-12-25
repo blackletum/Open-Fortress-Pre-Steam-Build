@@ -1,0 +1,54 @@
+# never, EVER put these here. EVER
+client*.pdb
+server*.pdb
+server*.dbg
+game_shader*.dbg
+
+# we dont need these for anything lol
+download/*
+!download/.gitkeep
+custom/*
+!custom/.gitkeep
+cache/*
+# user cfgs
+cfg/config.cfg
+cfg/loadout.cfg
+cfg/user.scr
+cfg/banned_user.cfg
+cfg/badips.txt
+cfg/*.scr
+!cfg/*_default.scr
+cfg/server.cfg
+cfg/pet.txt
+cfg/server_blacklist.txt
+
+# screeshots
+screenshots/*
+
+# cache
+*.cache
+glshaders.cfg
+ServerConfig.vdf
+videoconfig_linux.cfg
+log
+*.log
+*.tmp
+*.ain
+sound/temp
+materials/temp
+media/viewed.res
+tf2_playerstats.dmx
+GameState.txt
+*.dt
+*.lst
+*.rad
+*.ain
+maps/dm_broadway_dev.bsp
+*.dem
+*.lib
+cfg/autoexec.cfg
+stats.txt
+cache/DownloadCache.db
+/modelsrc
+/materials/models/propper
+/models/propper

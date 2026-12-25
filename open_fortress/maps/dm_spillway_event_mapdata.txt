@@ -1,0 +1,11 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"4" // flamethrower
+		{
+			"weaponname"	"tf_weapon_flamethrower_mercenary"
+			"Model"		""
+		}
+	}
+}

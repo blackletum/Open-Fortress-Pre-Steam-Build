@@ -1,0 +1,11 @@
+"Patch"
+{
+  include "materials/models/player/items/cosmetic_base.vmt"
+
+  insert
+  {    
+    "$basetexture" "models\workshop\player\items\soldier\manon_glasses\diffuse"
+	"$bumpmap" "models\workshop\player\items\soldier\manon_glasses\normal"
+	"$phongexponenttexture" "models\workshop\player\items\soldier\manon_glasses\expmask"
+  }
+}

@@ -1,0 +1,12 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "dm_hangar/moon_cube"
+//	"$bumpmap" "models\props_moonbase/moon_cube_crystal01_normal"
+	"$envmapcontrast" "0"
+	"$envmap" "cubemaps/cubemap_sheen002"
+//	"$envmap" "cubemaps/cubemap_shapes001"
+	"$envmaptint" "[ 0.15 0.17 0.11 ]"
+	"$basealphaenvmapmask" "1"
+//	"$normalmapalphaenvmapmask" "1"
+	"$surfaceprop" "Glass"
+}

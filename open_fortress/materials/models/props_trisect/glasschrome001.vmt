@@ -1,0 +1,10 @@
+"vertexlitgeneric"
+{
+	"$basetexture" "models/props_trisect/glasschrome001"
+	"$basealphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+$alpha 0.5
+	"$translucent" 1
+	"$surfaceprop" "glass"
+	"%keywords" "tf"
+}

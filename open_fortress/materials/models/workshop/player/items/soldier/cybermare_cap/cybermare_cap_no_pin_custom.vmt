@@ -1,0 +1,11 @@
+"Patch"
+{
+  include "materials/models/player/items/cosmetic_colorable_predefined_phong.vmt"
+
+  insert
+  {    
+    "$basetexture" "models\workshop\player\items\soldier\cybermare_cap\Cybermare_capNOPINS_Material_diffuse"
+	"$bumpmap" "models\workshop\player\items\soldier\cybermare_cap\Cybermare_capNOPINS_Material_normal"
+	"$phongexponenttexture" "models\workshop\player\items\soldier\cybermare_cap\Cybermare_capNOPINS_Material_expmask"
+  }
+}

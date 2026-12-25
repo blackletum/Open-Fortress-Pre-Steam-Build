@@ -1,0 +1,10 @@
+"UnlitGeneric"
+{
+      "$basetexture" "HUD/medals/perforated_medal"
+      "$translucent" "1"
+
+      "$ignorez" "1"
+		"$distancealpha" "0"
+		"$vertexalpha" "1"
+
+}

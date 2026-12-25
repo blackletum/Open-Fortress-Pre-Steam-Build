@@ -1,0 +1,16 @@
+WorldVertexTransition
+{
+	$basetexture "metal/imetal005"
+	$bumpmap "metal/imetal_normal"
+	$surfaceprop metal
+
+	$basetexture2 "nature/snow_full001"
+	$bumpmap2 "nature/snow_full001_normal"
+	$surfaceprop2 snow
+
+	"$normalmapalphaenvmapmask" 1
+	"$envmap" "env_cubemap"
+	"$blendmodulatetexture" "metal/imetal_blendmask"
+
+	%keywords "tf, snow"
+}

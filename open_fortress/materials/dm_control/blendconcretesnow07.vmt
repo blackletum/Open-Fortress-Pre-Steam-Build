@@ -1,0 +1,17 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "Concrete/concretefloor007"
+	"$basetexture2" "Nature/snow_full001"
+	"%tooltexture" "Concrete/concretefloor007"
+        //"$blendmodulatetexture" "Concrete/concretefloor007_blendmask"
+	"$blendmodulatetexture" "Nature/snowwall_blendmask"
+	"$bumpmap" "concrete/concretefloor007_height"
+	"$bumpmap2" "Nature/snow_full001_normal"
+	"%keywords" "tf"
+	"$ssbump" "1"
+	"$surfaceprop" "concrete"
+	"$surfaceprop2" "dirt"
+
+
+}
+ 

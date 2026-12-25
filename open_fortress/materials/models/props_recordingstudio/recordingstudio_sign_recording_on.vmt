@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/props_recordingstudio/recordingstudio_sign_recording_on"
+	"$surfaceprop"	"metal"
+	"$selfillum" "1"
+}

@@ -1,0 +1,1770 @@
+//
+// VOL_NORM		1.0f
+//
+//-----------------------------------------------------------------------------
+// common attenuation values
+//-----------------------------------------------------------------------------
+//
+// DON'T USE THESE - USE SNDLVL_ INSTEAD!!!
+//	ATTN_NONE		0.0f	
+//	ATTN_NORM		0.8f
+//	ATTN_IDLE		2.0f
+//	ATTN_STATIC		1.25f 
+//	ATTN_RICOCHET	1.5f
+//	ATTN_GUNFIRE	0.27f
+//
+//	SNDLVL_NONE		= 0,
+//	SNDLVL_25dB		= 25,
+//	SNDLVL_30dB		= 30,
+//	SNDLVL_35dB		= 35,
+//	SNDLVL_40dB		= 40,
+//	SNDLVL_45dB		= 45,
+//	SNDLVL_50dB		= 50,	= 3.9
+//	SNDLVL_55dB		= 55,	= 3.0
+//	SNDLVL_IDLE		= 60,	= 2.0
+//	SNDLVL_TALKING		= 60,	= 2.0
+//	SNDLVL_60dB		= 60,	= 2.0
+//	SNDLVL_65dB		= 65,	= 1.5
+//	SNDLVL_STATIC		= 66,	= 1.25
+//	SNDLVL_70dB		= 70,	= 1.0
+//	SNDLVL_NORM		= 75,
+//	SNDLVL_75dB		= 75,	= 0.8
+//	SNDLVL_80dB		= 80,	= 0.7
+//	SNDLVL_85dB		= 85,	= 0.6
+//	SNDLVL_90dB		= 90,	= 0.5
+//	SNDLVL_95dB		= 95,
+//	SNDLVL_100dB	= 100,	= 0.4
+//	SNDLVL_105dB	= 105,
+//	SNDLVL_120dB	= 120,
+//	SNDLVL_130dB	= 130,
+//	SNDLVL_GUNFIRE	= 140, = 0.27
+//	SNDLVL_140dB	= 140,	= 0.2
+//	SNDLVL_150dB	= 150,	= 0.2
+//
+
+/////////////////////////////////////////////
+// soldier from team fortress dos
+/////////////////////////////////////////////
+
+"soldier.FragsLeft1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_01.mp3"
+}
+
+"soldier.FragsLeft2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_02.mp3"
+}
+
+"soldier.FragsLeft3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_03.mp3"
+
+}
+
+"soldier.FragsLeft4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_04.mp3"
+}
+
+"soldier.FragsLeft5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_05.mp3"
+}
+
+"soldier.FragsLeft10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_fragsleft_10.mp3"
+}
+
+"soldier.CountDown1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_01.mp3"
+}
+"soldier.CountDown2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_02.mp3"
+}
+"soldier.CountDown3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_03.mp3"
+}
+"soldier.CountDown4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_04.mp3"
+}
+"soldier.CountDown5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_05.mp3"
+}
+"soldier.CountDown6"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_06.mp3"
+}
+"soldier.CountDown7"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_07.mp3"
+}
+"soldier.CountDown8"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_08.mp3"
+}
+"soldier.CountDown9"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_09.mp3"
+}
+"soldier.CountDown10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_countdown_10.mp3"
+}
+
+"soldier.RoundEnds10seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_10sec.mp3"
+}
+
+"soldier.RoundEnds1seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_1sec.mp3"
+}
+
+"soldier.RoundEnds20seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_20sec.mp3"
+}
+
+"soldier.RoundEnds2minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_2mins.mp3"
+}
+
+"soldier.RoundEnds2seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_2sec.mp3"
+}
+
+"soldier.RoundEnds30seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_30sec.mp3"
+}
+
+"soldier.RoundEnds3seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_3sec.mp3"
+}
+
+"soldier.RoundEnds4seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_4sec.mp3"
+}
+
+"soldier.RoundEnds5seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_5sec.mp3"
+}
+
+"soldier.RoundEnds15minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_15mins.mp3"
+}
+
+"soldier.RoundEnds10minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_10mins.mp3"
+}
+
+"soldier.RoundEnds5minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_timeleft_5mins.mp3"
+}
+
+"soldier.RoundEnds60seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_timeleft_1min.mp3"
+		"wave"			"vo/announcer_soldier/soldier_timeleft_1min_alt.mp3"
+	}
+}
+
+"soldier.TopThree"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_letsseesomemore01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_letsseesomemore02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_letsseesomemore03.mp3"
+	}
+}
+
+"soldier.NumberOne"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_holyshit01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_holyshit02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_holyshit02.mp3"
+	}
+}
+
+"soldier.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch02.mp3"
+	"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch03.mp3"
+}
+
+"soldier.DMRoundPrepare"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_roundstart_preparetofight01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_roundstart_preparetofight02.mp3"
+}
+
+"soldier.DMRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_roundstart01.mp3"
+	}
+}
+
+"soldier.PowerupsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_powerupspawn01.mp3"
+}
+
+"soldier.SuperWeaponsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_incoming.mp3"
+}
+
+"soldier.SuperWeaponSpawned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_spawned.mp3"
+}
+
+"soldier.SuperWeaponDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_dropped.mp3"
+}
+
+"soldier.SuperWeaponTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_taken.mp3"
+}
+
+"soldier.SuperWeaponTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_youtook.mp3"
+}
+
+"soldier.RipperIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_incoming.mp3"
+}
+
+"soldier.RipperSpawned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_spawned.mp3"
+}
+
+"soldier.RipperDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_dropped.mp3"
+}
+
+"soldier.RipperTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_taken.mp3"
+}
+
+"soldier.RipperTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_superwep_youtook.mp3"
+}
+
+"soldier.GIBIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_gib_incoming.mp3"
+}
+
+"soldier.GIBTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_GIB_taken02.mp3"
+}
+
+"soldier.GIBDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_gib_dropped.mp3"
+}
+
+"soldier.GIBSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_GIB_spawned01.mp3"
+}
+
+"soldier.GIBTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_GIB_taken01.mp3"
+	}
+}
+
+"soldier.QuadIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_quadlauncher_incoming.mp3"
+}
+
+"soldier.QuadSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_quadlauncher_spawned01.mp3"
+}
+
+"soldier.QuadDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_quadlauncher_dropped.mp3"
+}
+
+"soldier.QuadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_quadlauncher_taken01.mp3"
+}
+
+"soldier.QuadTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_quadlauncher_youtook.mp3"
+}
+
+"soldier.Berserk"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserk_spawned.mp3"
+}
+
+"soldier.BerserkIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserk_incoming.mp3"
+}
+
+"soldier.BerserkDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserk_dropped.mp3"
+}
+
+"soldier.BerserkSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserk_spawned.mp3"
+}
+
+"soldier.BerserkTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserkpoweruptaken01.mp3"
+}
+
+"soldier.BerserkTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_berserk_youtook.mp3"
+}
+
+"soldier.CritsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_crit02.mp3"
+}
+
+"soldier.Crits"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_crit01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_crit03.mp3"
+	}
+}
+
+"soldier.CritsDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_crit_dropped.mp3"
+}
+
+"soldier.CritTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_crittaken01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_crittaken02.mp3"
+	"wave"			"vo/announcer_soldier/soldier_crittaken03.mp3"
+}
+
+"soldier.CritTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_critpoweruptaken01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_critpoweruptaken02.mp3"
+}
+
+"soldier.Shield"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_shield_spawned.mp3"
+}
+
+"soldier.ShieldIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_shield_incoming.mp3"
+}
+
+"soldier.ShieldDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_shield_dropped.mp3"
+}
+
+"soldier.ShieldTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_shieldpoweruptaken01.mp3"
+}
+
+"soldier.ShieldTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_shield_youtook.mp3"
+}
+
+"soldier.Haste"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_haste_spawned.mp3"
+}
+
+"soldier.HasteIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_miscspawn.mp3"
+}
+
+"soldier.HasteDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_haste_dropped.mp3"
+}
+
+"soldier.HasteTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_hastepoweruptaken01.mp3"
+}
+
+"soldier.HasteTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_haste_youtook.mp3"
+}
+
+"soldier.Invisibility"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_invis_spawned.mp3"
+}
+
+"soldier.InvisibilityIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_miscspawn.mp3"
+}
+
+"soldier.InvisibilityDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_invis_dropped.mp3"
+}
+
+"soldier.InvisibilityTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_invispoweruptaken01.mp3"
+}
+
+"soldier.InvisibilityTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_invis_youtook.mp3"
+}
+
+"soldier.IsDominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_dominating01.mp3"
+}
+
+"soldier.GotDominated"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_95dB"
+	"rndwave"
+	{
+		"wave"		"vo/announcer_soldier/soldier_thatsgottahurt01.mp3"
+		"wave"		"vo/announcer_soldier/soldier_thatsgottahurt02.mp3"
+	}
+}
+
+"soldier.Dominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_dominating01.mp3"
+}
+
+"soldier.Excellent"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_excellent01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_excellent02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_excellent03.mp3"
+	}
+}
+
+"soldier.HolyShit"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_holyshit01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_holyshit02.mp3"
+}
+
+"soldier.Headshot"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_headshot01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_headshot02.mp3"
+	"wave"			"vo/announcer_soldier/soldier_headshot03.mp3"
+}
+
+"soldier.Humiliation"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_humiliation01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_humiliation02.mp3"
+	"wave"			"vo/announcer_soldier/soldier_humiliation03.mp3"
+	"wave"			"vo/announcer_soldier/soldier_humiliation04.mp3"
+}
+
+"soldier.Impressive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_excellent02.mp3"
+	"wave"			"vo/announcer_soldier/soldier_impressive01.mp3"
+}
+
+"soldier.FirstBlood" // Hellen announcer Naming Scheme
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_firstblood01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_firstblood02.mp3"
+}
+
+"soldier.Megahealth"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+		"wave"			"vo/announcer_soldier/soldier_megahealth01.mp3"
+}
+
+"soldier.Midair"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_midair01.mp3"
+}
+
+"soldier.GotRevenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_revenge01.mp3"
+}
+
+"soldier.Revenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_revenge01.mp3"
+}
+
+"soldier.DM.LeadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadtaken01.mp3"
+}
+
+"soldier.DM.LeadLost"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadlost_01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_leadlost_02.mp3"
+}
+
+"soldier.DM.LeadTied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadtied01.mp3"
+}
+
+"soldier.DM.YourTeamTookLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadtaken01.mp3"
+}
+
+"soldier.DM.YourTeamLostLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadlost_01.mp3"
+	"wave"			"vo/announcer_soldier/soldier_leadlost_02.mp3"
+}
+
+"soldier.DM.YourTeamTiedLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_leadtied01.mp3"
+}
+
+"soldier.LastManWon"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_lms01.mp3"
+
+	}
+}
+
+"soldier.AM_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_95dB"
+	"rndwave"			
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_lms01.mp3"
+	}
+}
+
+"soldier.Inf_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_95dB"
+	"rndwave"			
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_lms01.mp3"
+	}
+}
+
+"soldier.InfRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_infection_roundstart01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_roundstart02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_roundstart03.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_roundstart04.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_roundstart05.mp3"
+	}
+}
+
+"soldier.SomeoneDied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_soldier/soldier_infection_someonedied01.mp3"
+}
+
+"soldier.SurvivorsWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin03.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin04.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin05.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin06.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_survivorswin06.mp3"
+	}
+}
+
+"soldier.ZombiesWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin03.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin04.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin05.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin06.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin07.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin08.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin09.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin10.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin11.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin11_alt.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin12.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin13.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin13_alt.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin14.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin15.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin16.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin17.mp3"
+		"wave"			"vo/announcer_soldier/soldier_infection_zombieswin18.mp3"
+	}
+}
+
+"soldier.Arena"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_arena01.mp3"
+	}
+}
+
+"soldier.ControlPoint" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_controlpoint01.mp3"
+	
+	}
+}
+
+"soldier.3Wave" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_ctf_3wave01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_ctf_3wave02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_ctf_3wave03.mp3"
+	}
+}
+
+"soldier.CTF" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_ctf01.mp3"
+	}
+}
+
+"soldier.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch03.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_deathmatch04.mp3"
+	}
+}
+
+"soldier.Duel" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_duel01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_duel02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_duel03.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_duel04.mp3"
+	}
+}
+
+"soldier.Escort" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_hunted01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_hunted02.mp3"
+	}
+}
+
+"soldier.Infection" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_infection01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_infection02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_infection03.mp3"
+	}
+}
+
+"soldier.Instagib" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_instagib01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_instagib02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_instagib03.mp3"
+	}
+}
+
+"soldier.LastManStanding" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_lms01.mp3"
+	}
+}
+
+"soldier.PlayerDestruction" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_pd01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_pd02.mp3"
+	}
+}
+
+"soldier.Push" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_push01.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_push02.mp3"
+		"wave"			"vo/announcer_soldier/soldier_gamemode_push03.mp3"
+	}
+}
+
+"soldier.TDM" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_soldier/soldier_gamemode_tdm01.mp3"
+	}
+}
+
+
+
+// CTF/Invade
+
+"soldier.CaptureFlag.EnemyCaptured" // Enemy has Capped
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_yourflagcaptured01.mp3"
+}
+
+"soldier.CaptureFlag.EnemyDropped" // Enemy Dropped the flag
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_yourflagdropped01.mp3"
+}
+
+"soldier.CaptureFlag.TeamReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_enemyflagreturned01.mp3"
+	}
+}
+
+"soldier.CaptureFlag.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_enemyhasflag01.mp3"
+	}
+}
+
+"soldier.CaptureFlag.TeamCaptured"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_enemyflagcaptured01.mp3"
+}
+
+"soldier.CaptureFlag.TeamCapturedExcited" // Used for... Mannpower??
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_soldier/soldier_enemyflagcaptured01.mp3"
+}
+
+"soldier.CaptureFlag.TeamDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_enemyflagdropped01.mp3"
+}
+
+"soldier.CaptureFlag.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_yourflagreturned01.mp3"
+}
+
+"soldier.CaptureFlag.TeamStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_youhaveflag01.mp3"
+}
+
+"soldier.Resource.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_enemydroppedball01.mp3" // please replace these later
+		"wave"	"vo/announcer_soldier/soldier_enemydroppedball02.mp3"
+	}
+}
+
+"soldier.Resource.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_soldier/soldier_enemyhasflag01.mp3"
+}
+ 
+"soldier.Resource.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_enemyflagreturned01.mp3"
+	}
+}
+
+"soldier.Resource.TeamDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_youdroppedflag01.mp3"
+	}
+}
+
+"soldier.Resource.TeamStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_youhaveflag01.mp3"
+	}
+}
+
+"soldier.Resource.TeamReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_soldier/soldier_yourflagreturned01.mp3"
+	}
+}
+
+// Misc
+
+"soldier.Laugh"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_95dB"
+	"rndwave"
+	{
+		"wave"		"vo/announcer_soldier/soldier_laugh01.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh02.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh03.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh04.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh05.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh06.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh07.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh08.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh09.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh10.mp3"
+		"wave"		"vo/announcer_soldier/soldier_laugh11.mp3"
+	}
+}
+
+"soldier.Shriek"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_95dB"
+	"rndwave"
+	{
+		"wave"		"vo/announcer_soldier/soldier_shriek01.mp3"
+		"wave"		"vo/announcer_soldier/soldier_shriek02.mp3"
+	}
+}
+
+"soldier.ThatsGottaHurt"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"4.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_95dB"
+	"rndwave"
+	{
+		"wave"		"vo/announcer_soldier/soldier_thatsgottahurt01.mp3"
+		"wave"		"vo/announcer_soldier/soldier_thatsgottahurt02.mp3"
+	}
+}
+
+"soldier.Game.YourTeamWon"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"		"4.000"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+	"rndwave"
+	{
+		"wave"		"vo/announcer_soldier/soldier_youwin.mp3"
+		"wave"		"vo/announcer_soldier/soldier_youwin2.mp3"
+	}
+}
+
+"soldier.Game.YourTeamLost"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"		"4.000"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+
+	"wave"		"vo/announcer_soldier/soldier_youlose.mp3"
+}

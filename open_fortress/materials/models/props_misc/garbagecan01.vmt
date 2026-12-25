@@ -1,0 +1,8 @@
+"VertexLitGeneric"
+{
+	"$basetexture"   "models/props_misc/garbagecan01"
+	"$surfaceprop"   "metal"
+	"$model" 1 
+	"%keywords"      " tf"
+
+}

@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/props_recordingstudio/recordingstudio_flightcase"
+
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "2"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$basemapalphaphongmask" "1"
+
+	"$envmap" "cubemaps/cubemap_sheen001"
+	"$envmaptint" "[.5 .5 .5]"
+	"$normalmapalphaenvmapmask" "1"
+}

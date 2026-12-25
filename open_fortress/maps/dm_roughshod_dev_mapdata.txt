@@ -1,0 +1,30 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"0" // kritz spawn rockets
+		{
+		}
+		"1" // garage rockets
+		{
+		}
+		"2" // railgun
+		{
+		}
+		"3" // lightning gun
+		{
+		}
+		"4" // shotgun
+		{
+		}
+		"6" // grenade launcher
+		{
+		}
+		"9" // tommygun
+		{
+		}
+		"11" // nailgun
+		{
+		}
+	}
+}

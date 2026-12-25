@@ -1,0 +1,11 @@
+"patch"
+{
+	"include"		"materials/WATER/WATER_SAWMILL.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dm_blacksite/c744_-294_8"
+		"Proxies"
+		{
+		}
+	}
+}

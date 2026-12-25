@@ -1,0 +1,5 @@
+"VertexlitGeneric"
+{
+	"$basetexture" "models/props_mist/mist_fan_02_ribbon"
+	 $nocull 1
+}

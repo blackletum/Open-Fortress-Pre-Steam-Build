@@ -1,0 +1,12 @@
+"Patch"
+{
+
+	include "materials/models/player/items/cosmetic_colorable_predefined_phong.vmt"
+	
+	insert
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/rocky_set/merc_rockypants_custom"
+		"$bumpmap"		"models/workshop/player/items/soldier/rocky_set/merc_rockypants_normal"
+	}
+}
+

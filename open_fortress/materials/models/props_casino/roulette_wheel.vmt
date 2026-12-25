@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/props_casino/roulette_wheel"
+	"$bumpmap" "models/props_casino/roulette_wheel_normal"
+
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "3"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$bumpmapalphaphongmask" "1"
+
+	"$envmap" "cubemaps/cubemap_sheen001"	
+	"$envmaptint" "[ 2.5 1.9 1.15 ]"
+}

@@ -1,0 +1,37 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "8864"
+	"mapversion" "733"
+	"formatversion" "100"
+	"prefab" "1"
+}
+world
+{
+	"id" "391771"
+	"mapversion" "733"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_tf2_04"
+}
+entity
+{
+	"id" "391772"
+	"classname" "logic_auto"
+	"spawnflags" "1"
+	"targetname" "barrel_spawner"
+	connections
+	{
+		"OnMultiNewRound" "Exploding_barrel_template*,ForceSpawn,,0,-1"
+	}
+	"origin" "480 -1888 -248"
+	editor
+	{
+		"color" "220 30 220"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 -6268]"
+	}
+}

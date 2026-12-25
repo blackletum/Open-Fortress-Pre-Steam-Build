@@ -1,0 +1,1002 @@
+//
+// VOL_NORM		1.0f
+//
+//-----------------------------------------------------------------------------
+// common attenuation values
+//-----------------------------------------------------------------------------
+//
+// DON'T USE THESE - USE SNDLVL_ INSTEAD!!!
+//	ATTN_NONE		0.0f	
+//	ATTN_NORM		0.8f
+//	ATTN_IDLE		2.0f
+//	ATTN_STATIC		1.25f 
+//	ATTN_RICOCHET	1.5f
+//	ATTN_GUNFIRE	0.27f
+//
+//	SNDLVL_NONE		= 0,
+//	SNDLVL_25dB		= 25,
+//	SNDLVL_30dB		= 30,
+//	SNDLVL_35dB		= 35,
+//	SNDLVL_40dB		= 40,
+//	SNDLVL_45dB		= 45,
+//	SNDLVL_50dB		= 50,	= 3.9
+//	SNDLVL_55dB		= 55,	= 3.0
+//	SNDLVL_IDLE		= 60,	= 2.0
+//	SNDLVL_TALKING		= 60,	= 2.0
+//	SNDLVL_60dB		= 60,	= 2.0
+//	SNDLVL_65dB		= 65,	= 1.5
+//	SNDLVL_STATIC		= 66,	= 1.25
+//	SNDLVL_70dB		= 70,	= 1.0
+//	SNDLVL_NORM		= 75,
+//	SNDLVL_75dB		= 75,	= 0.8
+//	SNDLVL_80dB		= 80,	= 0.7
+//	SNDLVL_85dB		= 85,	= 0.6
+//	SNDLVL_90dB		= 90,	= 0.5
+//	SNDLVL_95dB		= 95,
+//	SNDLVL_100dB	= 100,	= 0.4
+//	SNDLVL_105dB	= 105,
+//	SNDLVL_120dB	= 120,
+//	SNDLVL_130dB	= 130,
+//	SNDLVL_GUNFIRE	= 140, = 0.27
+//	SNDLVL_140dB	= 140,	= 0.2
+//	SNDLVL_150dB	= 150,	= 0.2
+//
+
+//////////////////////////////////////////
+// Aditional Default Announcer voicelines
+//////////////////////////////////////////
+
+"Announcer.DOM_FriendlyLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"	"vo/announcer_dec_kill01.mp3"
+		"wave"	"vo/announcer_dec_kill02.mp3"
+		"wave"	"vo/announcer_dec_kill03.mp3"
+		"wave"	"vo/announcer_dec_kill04.mp3"
+		"wave"	"vo/announcer_dec_kill05.mp3"
+		"wave"	"vo/announcer_dec_kill06.mp3"
+		"wave"	"vo/announcer_dec_kill09.mp3"
+		"wave"	"vo/announcer_dec_kill10.mp3"
+		"wave"	"vo/announcer_dec_kill11.mp3"
+		"wave"	"vo/announcer_dec_kill13.mp3"
+		"wave"	"vo/announcer_dec_kill14.mp3"
+		"wave"	"vo/announcer_dec_kill15.mp3"
+		"wave"	"vo/announcer_plr_racegeneral14.mp3"
+	}
+}
+
+"Announcer.DOM_EnemyLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_dec_failure01.mp3"
+		"wave"	"vo/announcer_dec_failure02.mp3"
+		"wave"	"vo/announcer_plr_racegeneral02.mp3"
+		"wave"	"vo/announcer_plr_racegeneral04.mp3"
+		"wave"	"vo/announcer_plr_racegeneral05.mp3"
+		"wave"	"vo/announcer_plr_racegeneral13.mp3"
+		"wave"	"vo/announcer_plr_racegeneral15.mp3"
+	}
+}
+
+"Announcer.DOM_FriendlyClose"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"	"vo/announcer_plr_racegeneral01.mp3"
+	"wave"	"vo/announcer_plr_racegeneral06.mp3"
+	"wave"	"vo/announcer_plr_racegeneral07.mp3"
+	"wave"	"vo/announcer_plr_racegeneral08.mp3"
+	"wave"	"vo/announcer_plr_racegeneral09.mp3"
+	"wave"	"vo/announcer_plr_racegeneral10.mp3"
+	"wave"	"vo/announcer_plr_racegeneral12.mp3"
+}
+
+"Announcer.DOM_EnemyClose"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_do_not_fail_this_time.mp3"
+		"wave"	"vo/announcer_you_must_not_fail_this_time.mp3"
+		"wave"	"vo/announcer_plr_racegeneral03.mp3"
+		"wave"	"vo/announcer_plr_racegeneral06.mp3"
+		"wave"	"vo/announcer_plr_racegeneral07.mp3"
+		"wave"	"vo/announcer_plr_racegeneral08.mp3"
+		"wave"	"vo/announcer_plr_racegeneral09.mp3"
+		"wave"	"vo/announcer_plr_racegeneral10.mp3"
+		"wave"	"vo/announcer_plr_racegeneral11.mp3"
+		"wave"	"vo/announcer_plr_racegeneral13.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.EnemyCaptured"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemycaptured.mp3"
+		"wave"	"vo/intel_enemycaptured.mp3"
+		"wave"	"vo/intel_enemycaptured2.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemydropped.mp3"
+		"wave"	"vo/intel_enemydropped2.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.TeamReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemyreturned.mp3"
+		"wave"	"vo/intel_enemyreturned2.mp3"
+		"wave"	"vo/intel_enemyreturned3.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemystolen.mp3"
+		"wave"	"vo/intel_enemystolen2.mp3"
+		"wave"	"vo/intel_enemystolen3.mp3"
+		"wave"	"vo/intel_enemystolen4.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.FlagSpawn"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"items/itembk2.wav"
+}
+
+"Announcer.CaptureFlag.TeamCaptured"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/intel_teamcaptured.mp3"
+}
+
+"Announcer.CaptureFlag.TeamCapturedExcited"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_teamcaptured_excited.mp3"
+		"wave"	"vo/intel_teamcaptured_excited2.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.TeamDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_teamdropped.mp3"
+		"wave"	"vo/intel_teamdropped2.mp3"
+	}
+}
+
+"Announcer.CaptureFlag.TeamReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/intel_teamreturned.mp3"
+}
+
+"Announcer.CaptureFlag.TeamStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/intel_teamstolen.mp3"
+}
+
+"Announcer.ControlPoint.CaptureWarn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/announcer_last_flag.mp3"
+		"wave"	"vo/announcer_last_flag2.mp3"
+	}
+}
+
+
+"Announcer.Invade.EnemyCaptured"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_enemycaptured.mp3"
+}
+
+"Announcer.Invade.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_enemydropped.mp3"
+}
+
+"Announcer.Invade.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_enemystolen.mp3"
+}
+
+"Announcer.Invade.FlagReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_teamreturned.mp3"
+}
+
+"Announcer.Invade.TeamCaptured"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_teamcaptured.mp3"
+}
+
+"Announcer.Invade.TeamDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_teamdropped.mp3"
+}
+
+"Announcer.Invade.TeamStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/invade_intel_teamstolen.mp3"
+}
+
+"Announcer.Resource.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemydropped.mp3"
+		"wave"	"vo/intel_enemydropped2.mp3"
+	}
+}
+
+"Announcer.Resource.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemystolen.mp3"
+		"wave"	"vo/intel_enemystolen2.mp3"
+		"wave"	"vo/intel_enemystolen3.mp3"
+		"wave"	"vo/intel_enemystolen4.mp3"
+	}
+}
+ 
+"Announcer.Resource.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_enemyreturned.mp3"
+		"wave"	"vo/intel_enemyreturned2.mp3"
+		"wave"	"vo/intel_enemyreturned3.mp3"
+	}
+}
+
+"Announcer.Resource.FlagSpawn"
+{
+	"channel"		"CHAN_STATIC"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"items/itembk2.wav"
+}
+
+"Announcer.Resource.TeamDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"rndwave"
+	{
+		"wave"	"vo/intel_teamdropped.mp3"
+		"wave"	"vo/intel_teamdropped2.mp3"
+	}
+}
+
+"Announcer.Resource.TeamStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/intel_teamstolen.mp3"
+}
+
+"Announcer.Resource.TeamReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/intel_teamreturned.mp3"
+}
+
+/////////////////////////////////////////////
+// Dm Support start
+/////////////////////////////////////////////
+
+"Announcer.FragsLeft1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_ends_1sec.mp3"
+
+}
+
+"Announcer.FragsLeft2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_ends_2sec.mp3"
+}
+
+"Announcer.FragsLeft3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_ends_3sec.mp3"
+}
+
+"Announcer.FragsLeft4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+
+	"wave"			"vo/announcer_ends_4sec.mp3"
+}
+
+"Announcer.FragsLeft5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_5sec.mp3"
+}
+
+"Announcer.FragsLeft10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_count_10.mp3"
+
+}
+
+"Announcer.CountDown1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_1sec.mp3"
+
+}
+"Announcer.CountDown2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_2sec.mp3"
+}
+"Announcer.CountDown3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_3sec.mp3"
+}
+"Announcer.CountDown4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_4sec.mp3"
+}
+"Announcer.CountDown5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_5sec.mp3"
+}
+
+"Announcer.CountDown6"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_6sec.mp3"
+}
+"Announcer.CountDown7"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_7sec.mp3"
+}
+"Announcer.CountDown8"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_8sec.mp3"
+}
+"Announcer.CountDown9"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_ends_9sec.mp3"
+}
+"Announcer.CountDown10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/announcer_countdown_10.mp3"
+}
+
+"Announcer.DMRoundPrepare"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_compbegins10_rare_01.mp3"
+		"wave"			"vo/compmode/cm_admin_compbegins10_rare_02.mp3"
+		"wave"			"vo/compmode/cm_admin_compbegins10_rare_03.mp3"
+	}
+}
+
+"Announcer.DMRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_round_start_01.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_02.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_03.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_04.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_05.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_06.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_07.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_08.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_09.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_10.mp3"
+		"wave"			"vo/compmode/cm_admin_round_start_11.mp3"
+		
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_01.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_02.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_03.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_04.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_05.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_06.mp3"
+		"wave"			"vo/compmode/cm_admin_compbeginsstart_07.mp3"
+		
+		"wave"			"vo/announcer_am_gamestarting04.mp3"
+		"wave"			"vo/announcer_am_gamestarting05.mp3"
+	}
+}
+
+"Announcer.FirstPlace"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_callout_yes_09.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_12.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_14.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_15.mp3"
+	}
+}
+
+"Announcer.SecondPlace"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_callout_yes_01.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_02.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_06.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_08.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_03.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_15.mp3"
+	}
+}
+
+"Announcer.ThirdPlace"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_outlier_yes_01.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_08.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_11.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_yes_17.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_rare_01.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_rare_02.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_yes_rare_05.mp3"
+	}
+}
+
+"Announcer.LastPlace"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_callout_no_rare_01.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_rare_02.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_rare_03.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_rare_04.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_rare_05.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_05.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_06.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_07.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_10.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_14.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_15.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_16.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_18.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_20.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_no_21.mp3"
+	}
+}
+
+"Announcer.PowerupsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_alert.mp3"
+		"wave"			"vo/announcer_attention.mp3"
+	}
+}
+
+"Announcer.Crits"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_crit01.mp3"
+		"wave"			"vo/announcer_crit02.mp3"
+		"wave"			"vo/announcer_crit03.mp3"
+		"wave"			"vo/announcer_crit04.mp3"
+		"wave"			"vo/announcer_crit05.mp3"
+		"wave"			"vo/announcer_crit06.mp3"
+		"wave"			"vo/announcer_crit07.mp3"
+	}
+}
+
+"Announcer.CritTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_crittaken01.mp3"
+		"wave"			"vo/announcer_crittaken02.mp3"
+		"wave"			"vo/announcer_crittaken03.mp3"
+	}
+}
+
+"Announcer.ShieldTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"wave"			"vo/killstreak/announcer_ks_15.mp3"
+}
+
+"Announcer.Haste"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_haste01.mp3"
+		"wave"			"vo/announcer_haste02.mp3"
+		"wave"			"vo/announcer_haste03.mp3"
+		"wave"			"vo/announcer_haste04.mp3"
+		"wave"			"vo/announcer_speed01.mp3"
+		"wave"			"vo/announcer_speed02.mp3"
+	}
+}
+
+"Announcer.Invisibility"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_invisibility01.mp3"
+		"wave"			"vo/announcer_invisibility02.mp3"
+		"wave"			"vo/announcer_invisibility03.mp3"
+		"wave"			"vo/announcer_invisibility04.mp3"
+		"wave"			"vo/announcer_invisibility05.mp3"
+	}
+}
+
+"Announcer.Shield"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_shield01.mp3"
+		"wave"			"vo/announcer_shield02.mp3"
+		"wave"			"vo/announcer_shield03.mp3"
+		"wave"			"vo/announcer_shield04.mp3"
+		"wave"			"vo/announcer_uber10.mp3"
+	}
+}
+
+"Announcer.Dominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_dec_kill08.mp3"
+		"wave"			"vo/announcer_dec_kill09.mp3"
+	}
+}
+
+"Announcer.Excellent"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/killstreak/announcer_ks_03.mp3"
+		"wave"			"vo/killstreak/announcer_ks_04.mp3"
+		"wave"			"vo/killstreak/announcer_ks_05.mp3"
+		"wave"			"vo/killstreak/announcer_ks_06.mp3"
+	}
+}
+
+"Announcer.HolyShit"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/killstreak/announcer_ks_18.mp3"
+		"wave"			"vo/killstreak/announcer_ks_21.mp3"
+	}
+}
+
+"Announcer.Humiliation"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_misc_01.mp3"
+		"wave"			"vo/compmode/cm_admin_misc_02.mp3"
+		"wave"			"vo/compmode/cm_admin_misc_09.mp3"
+	}
+}
+
+"Announcer.Impressive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_impressive01.mp3"
+		"wave"			"vo/announcer_impressive02.mp3"
+	}
+}
+
+"Announcer.Revenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/announcer_revenge01.mp3"
+		"wave"			"vo/announcer_revenge02.mp3"
+		"wave"			"vo/announcer_revenge03.mp3"
+	}
+}
+
+"Announcer.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_NONE"
+	
+	"rndwave"
+	{
+		"wave"			"vo/compmode/cm_admin_outlier_question_01.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_question_02.mp3"
+		"wave"			"vo/compmode/cm_admin_outlier_question_09.mp3"
+		"wave"			"vo/compmode/cm_admin_callout_question_13.mp3"
+	}
+}
+
+/////////////////////////////////////////////
+// DM SUPPORT END
+/////////////////////////////////////////////

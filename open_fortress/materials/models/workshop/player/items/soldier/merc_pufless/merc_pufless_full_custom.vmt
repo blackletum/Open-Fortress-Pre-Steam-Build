@@ -1,0 +1,17 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_colorable.vmt"
+	
+	insert
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/merc_pufless/merc_pufless_full"
+		"$bumpmap"		"models/workshop/player/items/soldier/merc_pufless/merc_pufless_normal"
+		"$phong"		"1"
+		"$phongexponent"		"20.000000"
+		"$phongboost"		"0.80000"
+		"$phongfresnelranges"		"[.25 .5 1]"
+		"$rimlight"		"1"
+		"$rimlightexponent"		"4"
+		"$rimlightboost"		"2"
+	}
+}

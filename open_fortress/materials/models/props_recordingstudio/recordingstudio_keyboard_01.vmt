@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/props_recordingstudio/recordingstudio_keyboard_01"
+
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "2"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$basemapalphaphongmask" "1"
+}

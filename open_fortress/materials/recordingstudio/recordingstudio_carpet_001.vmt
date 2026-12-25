@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"recordingstudio/recordingstudio_carpet_001"
+	"%keywords" "tf"
+        "$surfaceprop" "carpet"
+}

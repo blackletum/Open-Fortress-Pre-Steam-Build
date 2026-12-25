@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "recordingstudio/recordingstudio_sign_wayfinding_001"
+	"$decal" "1"
+        "$translucent" "1"
+        "$color" "{127 17 5}"
+	"%keywords" "tf"
+}

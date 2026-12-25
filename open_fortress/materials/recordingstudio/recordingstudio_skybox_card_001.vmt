@@ -1,0 +1,8 @@
+"UnlitGeneric"
+{
+	"$basetexture" "recordingstudio/recordingstudio_skybox_card_001"
+	"%keywords" "tf"
+	"$translucent" "1"
+        "$vertexalpha" "1"
+        "$vertexcolor" "1"
+}

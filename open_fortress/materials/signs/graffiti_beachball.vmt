@@ -1,0 +1,8 @@
+"LightmappedGeneric"
+{
+	"$baseTexture" "signs/graffiti_beachball"
+	"$decal" 1
+	"$decalscale" 1
+	"$translucent" 1
+	"%keywords" "tf"
+}

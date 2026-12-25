@@ -1,0 +1,61 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"1"
+		{
+			"weaponname"	"tf_weapon_supershotgun"
+			"Model"		""
+		}
+		"2"
+		{
+			"weaponname"	"tf_weapon_assaultrifle"
+			"Model"		""
+		}
+		"3"
+		{
+			"weaponname"	"tf_weapon_dynamite_bundle"
+			"Model"		""
+		}
+		"4"
+		{
+			"weaponname"	"tf_weapon_flamethrower_mercenary"
+			"Model"		""
+		}
+		"5"
+		{
+			"weaponname"	"tf_weapon_gatlinggun"
+			"Model"		""
+		}
+		"6"
+		{
+			"weaponname"	"tf_weapon_railgun"
+			"Model"		""
+		}
+		"8"
+		{
+			"weaponname"	"tf_weapon_rocketlauncher_dm"
+			"Model"		""
+		}
+		"9"
+		{
+			"weaponname"	"tf_weapon_shotgun_mercenary"
+			"Model"		""
+		}
+		"10"
+		{
+			"weaponname"	"tf_weapon_grenadelauncher_mercenary"
+			"Model"		""
+		}
+		"11"
+		{
+			"weaponname"	"tf_weapon_tommygun"
+			"Model"		""
+		}
+		"20"
+		{
+			"weaponname"	"tf_weapon_gib"
+			"Model"		""
+		}
+	}
+}

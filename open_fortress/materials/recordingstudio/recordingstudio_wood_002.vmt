@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "recordingstudio/recordingstudio_wood_002"
+	"$surfaceprop" "wood"
+	"%keywords" "tf"
+        "$reflectivity" "0.35"
+}

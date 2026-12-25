@@ -1,0 +1,15 @@
+"WorldVertexTransition"
+{
+	"$basetexture2" "Nature/dirtground_canyon4"
+	"$basetexture" "Nature/rockground006"
+	"%tooltexture" "editor-abs/blendttx/nature/blendrockground006"
+	"$bumpmap2" "Nature/dirtground006_height-ssbump"
+	"$bumpmap" "Nature/rockground002_height-ssbump"
+	"$blendmodulatetexture" "Nature/dirtground003_blendmask"
+	"%detailtype" "tf_grass"
+	"%keywords" "tf"
+	"$ssbump" "1"
+	"$surfaceprop" "dirt"
+
+
+}

@@ -1,0 +1,63 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"0" // grenade launcher
+		{
+		}
+		"1" // super shotgun
+		{
+		}
+		"2" // tommy gun (rounded building)
+		{
+		}
+		"3" // railgun
+		{
+		}
+		"4" // nailgun (gate A)
+		{
+		}
+		"5" // gatling gun
+		{
+		}
+		"6" // revolver
+		{
+		}
+		"7" // lightning gun
+		{
+		}
+		"8" // tommy gun (mega health)
+		{
+		}
+		"9" // shotgun (mega health)
+		{
+		}
+		"10" // quad launcher
+		{
+		}
+		"11" // nailgun (quad room)
+		{
+		}
+		"12" // assault rifle
+		{
+		}
+		"13" // flamethrower mercenary
+		{
+		}
+		"14" // shotgun (quad room)
+		{
+		}
+		"15" // rocket launcher
+		{
+		}
+		"16" // tommy gun (speed powerup)
+		{
+		}
+		"17" // dynamite bundle
+		{
+		}
+		"18" // shotgun (container stack)
+		{
+		}
+	}
+}

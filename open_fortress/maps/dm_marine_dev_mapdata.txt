@@ -1,0 +1,57 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"0" // full ammo room rockets
+		{
+		}
+		"1" // gatling gun room rockets
+		{
+		}
+		"2" // railgun
+		{
+		}
+		"3" // lightning gun
+		{
+		}
+		"4" // galing gun room shotgun
+		{
+		}
+		"5" // shotgun outside kritz room
+		{
+		}
+		"6" // grenade launcher
+		{
+		}
+		"8" // kritz super shotgun
+		{
+		}
+		"9" // mega room tommygun
+		{
+		}
+		"10" // tommygun next to rail
+		{
+		}
+		"11" // nailgun
+		{
+		}
+		"14" // chaingun
+		{
+		}
+		"15" // kritz room rockets
+		{
+		}
+		"16" // flamethrower
+		{
+		}
+		"17" // assault rifle
+		{
+		}
+		"18" // shield jumppad nails
+		{
+		}
+		"19" // purple stairwell ssg
+		{
+		}
+	}
+}

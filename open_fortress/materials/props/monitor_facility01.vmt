@@ -1,0 +1,18 @@
+
+"UnLitTwoTexture"
+{
+	"$basetexture" "Props/monitor_facility01"
+	"$texture2"	"models/effects/teamplay_variety/cappoint_beam_lines_y"
+	"$surfaceprop" "glass"
+//	"$nocull" "1"
+	"%keywords" "tf"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$texture2transform"
+			"texturescrollrate" .1
+			"texturescrollangle" 90
+		}
+	}
+}

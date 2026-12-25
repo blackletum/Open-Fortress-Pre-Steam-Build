@@ -1,0 +1,10 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "japan/wood_blue_beam01"
+	"$surfaceprop" "wood"
+	"%keywords" "tf"
+	"$detail" "overlays/detail006"
+	"$detailscale" "1"
+	"$detailblendmode" "0"
+	"$detailblendfactor" "1"
+}

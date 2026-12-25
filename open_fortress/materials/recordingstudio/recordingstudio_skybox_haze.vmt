@@ -1,0 +1,24 @@
+"UnlitGeneric"
+{
+	"$basetexture"	"recordingstudio/recordingstudio_skybox_haze"
+        "$alpha" "0.3"
+	"$translucent" "1"
+        "$vertexalpha" "1"
+        "$vertexcolor" "1"
+	"%keywords" "tf"
+        "$color" "[1 0.93 0.9]"
+
+"Proxies"
+{
+
+"TextureScroll"
+{
+"texturescrollvar" "$basetexturetransform"
+"texturescrollrate" "0.06"
+"texturescrollangle" "180"
+}
+
+
+}
+
+}

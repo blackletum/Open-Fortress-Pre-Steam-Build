@@ -1,0 +1,11 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"carpet/of_carpet001_ylw4"
+	"$surfaceprop"	"carpet"
+	"$detail"	"carpet/of_carpet001_dt"
+	"$detailscale"	"1.5"
+	"$detailblendmode"	"0"
+	"$detailblendfactor"	"0.65"
+	"%keywords" "tf, tf_movies, carpet, fabric"
+	"$normalmap"	"carpet/of_carpet001_n"
+}

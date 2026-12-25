@@ -1,0 +1,25 @@
+"MapData"
+{
+	"WeaponSpawners"
+	{
+		"1"
+		{
+			"Weapon"	"tf_weapon_lightning_gun"
+			"Model"		""
+		}
+	}
+	{
+		"2"
+		{
+			"Weapon"	"tf_weapon_railgun"
+			"Model"		""
+		}
+	}
+	{
+		"3"
+		{
+			"Weapon"	"tf_weapon_rocketlauncher_dm"
+			"Model"		""
+		}
+	}
+}

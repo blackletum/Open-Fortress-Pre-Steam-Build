@@ -1,0 +1,20 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base.vmt"
+	
+	insert
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/merc_pufless/merc_pufless_camo"
+		"$bumpmap"		"models/workshop/player/items/soldier/merc_pufless/merc_pufless_normal"
+		"$phong"		"1"
+		"$phongexponent"		"20.000000"
+		"$phongboost"		"0.250000"
+		"$phongfresnelranges"		"[.25 .5 1]"
+		"$rimlight"		"1"
+		"$rimlightexponent"		"4"
+		"$rimlightboost"		"2"
+		"$blendtintbybasealpha"		"1"
+		"$blendtintcoloroverbase"		"0"
+		"$color2"		"{ 58 112 146 }"
+	}
+}

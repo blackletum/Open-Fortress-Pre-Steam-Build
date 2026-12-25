@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"carpet/of_carpet001_blu5"
+	"$surfaceprop"	"carpet"
+	//"%keywords" "tf, tf_movies, carpet, fabric"
+	"$normalmap"	"carpet/of_carpet001_n"
+}

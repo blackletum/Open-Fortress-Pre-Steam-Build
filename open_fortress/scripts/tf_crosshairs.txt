@@ -1,0 +1,222 @@
+WeaponData
+{
+TextureData
+{
+	"crosshair1"
+	{
+			"file"		"vgui/crosshairs/crosshair1"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair2"
+	{
+			"file"		"vgui/crosshairs/crosshair2"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair3"
+	{
+			"file"		"vgui/crosshairs/crosshair3"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair4"
+	{
+			"file"		"vgui/crosshairs/crosshair4"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair5"
+	{
+			"file"		"vgui/crosshairs/crosshair5"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair6"
+	{
+			"file"		"vgui/crosshairs/crosshair6"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"crosshair7"
+	{
+			"file"		"vgui/crosshairs/crosshair7"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}	
+	"default"
+	{
+			"file"		"vgui/crosshairs/default"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of01"
+	{
+			"file"		"vgui/crosshairs/of01"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of02"
+	{
+			"file"		"vgui/crosshairs/of02"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of03"
+	{
+			"file"		"vgui/crosshairs/of03"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of04"
+	{
+			"file"		"vgui/crosshairs/of04"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of05"
+	{
+			"file"		"vgui/crosshairs/of05"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of06"
+	{
+			"file"		"vgui/crosshairs/of06"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of07"
+	{
+			"file"		"vgui/crosshairs/of07"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of08"
+	{
+			"file"		"vgui/crosshairs/of08"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of09"
+	{
+			"file"		"vgui/crosshairs/of09"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of10"
+	{
+			"file"		"vgui/crosshairs/of10"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of11"
+	{
+			"file"		"vgui/crosshairs/of11"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of12"
+	{
+			"file"		"vgui/crosshairs/of12"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of13"
+	{
+			"file"		"vgui/crosshairs/of13"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of14"
+	{
+			"file"		"vgui/crosshairs/of14"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of15"
+	{
+			"file"		"vgui/crosshairs/of15"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of16"
+	{
+			"file"		"vgui/crosshairs/of16"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of17"
+	{
+			"file"		"vgui/crosshairs/of17"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of18"
+	{
+			"file"		"vgui/crosshairs/of18"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+	"of19"
+	{
+			"file"		"vgui/crosshairs/of19"
+			"x"		"0"
+			"y"		"0"
+			"width"		"64"
+			"height"	"64"
+	}
+}
+}

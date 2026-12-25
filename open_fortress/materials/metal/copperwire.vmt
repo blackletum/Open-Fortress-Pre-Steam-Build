@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "Metal/copperwire"
+	"$bumpmap" "Metal/copperwire_n"
+	"$surfaceprop" "metal"
+	"%keywords" "tf"
+}

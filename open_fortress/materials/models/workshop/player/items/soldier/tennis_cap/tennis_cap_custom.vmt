@@ -1,0 +1,18 @@
+"Patch"
+{
+  include "materials/models/player/items/of_cosmetic_colorable_predefined_phong.vmt"
+
+  insert
+  {    
+    "$basetexture" "models/workshop/player/items\soldier/tennis_cap/TennisCap_Material_diffuse"
+	"$bumpmap" "models\workshop\player\items\soldier\tennis_cap\TennisCap_Material_normal"
+	//"$phongexponenttexture" "models\workshop\player\items\soldier\tennis_cap\TennisCap_Material_expmask"
+	"$tintmasktexture" "models\workshop\player\items\soldier\tennis_cap\TennisCap_Material_PlayerColor"
+	"$translucent" "1"
+  }
+  
+  replace
+  {
+	"$blendtintbybasealpha"  "0" // Disable alpha coloring
+  }
+}

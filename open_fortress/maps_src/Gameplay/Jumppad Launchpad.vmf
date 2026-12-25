@@ -1,0 +1,310 @@
+versioninfo
+{
+	"editorversion" "400"
+	"editorbuild" "8864"
+	"mapversion" "742"
+	"formatversion" "100"
+	"prefab" "1"
+}
+viewsettings
+{
+	"bSnapToGrid" "1"
+	"bShowGrid" "1"
+	"bShowLogicalGrid" "0"
+	"nGridSpacing" "32"
+}
+palette_plus
+{
+	"color0" "255 255 255"
+	"color1" "255 255 255"
+	"color2" "255 255 255"
+	"color3" "255 255 255"
+	"color4" "255 255 255"
+	"color5" "255 255 255"
+	"color6" "255 255 255"
+	"color7" "255 255 255"
+	"color8" "255 255 255"
+	"color9" "255 255 255"
+	"color10" "255 255 255"
+	"color11" "255 255 255"
+	"color12" "255 255 255"
+	"color13" "255 255 255"
+	"color14" "255 255 255"
+	"color15" "255 255 255"
+}
+colorcorrection_plus
+{
+	"name0" ""
+	"weight0" "1"
+	"name1" ""
+	"weight1" "1"
+	"name2" ""
+	"weight2" "1"
+	"name3" ""
+	"weight3" "1"
+}
+light_plus
+{
+	"samples_sun" "6"
+	"samples_ambient" "40"
+	"samples_vis" "256"
+	"texlight" ""
+	"incremental_delay" "0"
+	"bake_dist" "1024"
+	"radius_scale" "1"
+	"brightness_scale" "1"
+	"ao_scale" "0"
+	"bounced" "1"
+	"incremental" "1"
+	"supersample" "0"
+	"bleed_hack" "1"
+	"soften_cosine" "0"
+	"debug" "0"
+	"cubemap" "1"
+	"hdr" "0"
+}
+bgimages_plus
+{
+}
+world
+{
+	"id" "394937"
+	"mapversion" "742"
+	"classname" "worldspawn"
+	"detailmaterial" "detail/detailsprites"
+	"detailvbsp" "detail.vbsp"
+	"maxpropscreenwidth" "-1"
+	"skyname" "sky_tf2_04"
+	group
+	{
+		"id" "394938"
+		editor
+		{
+			"color" "118 239 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "394939"
+		editor
+		{
+			"color" "118 239 0"
+			"groupid" "394938"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	group
+	{
+		"id" "394943"
+		editor
+		{
+			"color" "118 239 0"
+			"groupid" "394939"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+}
+entity
+{
+	"id" "394944"
+	"classname" "prop_static"
+	"angles" "0 270 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/props_gameplay/launchpad_base.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "2048 -1060 8"
+	editor
+	{
+		"color" "118 239 0"
+		"groupid" "394943"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 11000]"
+	}
+}
+entity
+{
+	"id" "394948"
+	"classname" "prop_static"
+	"angles" "0 270 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/props_gameplay/launchpad_arm.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "2048 -1060 12"
+	editor
+	{
+		"color" "118 239 0"
+		"groupid" "394943"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 11000]"
+	}
+}
+entity
+{
+	"id" "394952"
+	"classname" "prop_static"
+	"angles" "45 270 0"
+	"fademindist" "-1"
+	"fadescale" "1"
+	"lightmapresolutionx" "32"
+	"lightmapresolutiony" "32"
+	"model" "models/props_gameplay/launchpad_top.mdl"
+	"skin" "0"
+	"solid" "0"
+	"origin" "2048 -1060 10"
+	editor
+	{
+		"color" "118 239 0"
+		"groupid" "394943"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[1000 11000]"
+	}
+}
+entity
+{
+	"id" "394940"
+	"classname" "ofd_trigger_jump"
+	"apex_height_boost" "0"
+	"no_compensation" "0"
+	"origin" "2536 -1341.65 -186.4"
+	"soft_landing" "0"
+	"spawnflags" "1"
+	"StartDisabled" "0"
+	"target" "jump_target_1"
+	solid
+	{
+		"id" "394941"
+		side
+		{
+			"id" "74727"
+			"plane" "(2016 -1000 80) (2080 -1000 80) (2080 -1072 0)"
+			vertices_plus
+			{
+				"v" "2016 -1000 80"
+				"v" "2080 -1000 80"
+				"v" "2080 -1072 0"
+				"v" "2016 -1072 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 47.571] 0.25"
+			"vaxis" "[0 -1 0 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "74726"
+			"plane" "(2080 -960 0) (2016 -960 0) (2016 -1072 0)"
+			vertices_plus
+			{
+				"v" "2080 -960 0"
+				"v" "2016 -960 0"
+				"v" "2016 -1072 0"
+				"v" "2080 -1072 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 -47.571] 0.25"
+			"vaxis" "[0 -1 0 48] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "74725"
+			"plane" "(2016 -960 0) (2080 -960 0) (2080 -1000 80)"
+			vertices_plus
+			{
+				"v" "2016 -960 0"
+				"v" "2080 -960 0"
+				"v" "2080 -1000 80"
+				"v" "2016 -1000 80"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[1 0 0 48] 0.25"
+			"vaxis" "[0 0 -1 -11.2645] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "74723"
+			"plane" "(2080 -960 0) (2080 -1072 0) (2080 -1000 80)"
+			vertices_plus
+			{
+				"v" "2080 -960 0"
+				"v" "2080 -1072 0"
+				"v" "2080 -1000 80"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 -47.571] 0.25"
+			"vaxis" "[0 0 -1 -11.2645] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		side
+		{
+			"id" "74722"
+			"plane" "(2016 -960 0) (2016 -1000 80) (2016 -1072 0)"
+			vertices_plus
+			{
+				"v" "2016 -960 0"
+				"v" "2016 -1000 80"
+				"v" "2016 -1072 0"
+			}
+			"material" "TOOLS/TOOLSTRIGGER"
+			"uaxis" "[0 1 0 47.571] 0.25"
+			"vaxis" "[0 0 -1 -11.2645] 0.25"
+			"rotation" "0"
+			"lightmapscale" "16"
+			"smoothing_groups" "0"
+		}
+		editor
+		{
+			"color" "118 239 0"
+			"visgroupshown" "1"
+			"visgroupautoshown" "1"
+		}
+	}
+	editor
+	{
+		"color" "118 239 0"
+		"groupid" "394939"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1000]"
+	}
+}
+entity
+{
+	"id" "394956"
+	"classname" "info_target"
+	"angles" "0 0 0"
+	"targetname" "jump_target_1"
+	"origin" "2048 -1024 256"
+	editor
+	{
+		"color" "118 239 0"
+		"groupid" "394938"
+		"visgroupshown" "1"
+		"visgroupautoshown" "1"
+		"logicalpos" "[0 1500]"
+	}
+}

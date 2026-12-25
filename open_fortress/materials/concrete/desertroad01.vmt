@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"concrete/desertroad01"
+	"$surfaceprop"	"concrete"
+	"%keywords" "tf"
+}

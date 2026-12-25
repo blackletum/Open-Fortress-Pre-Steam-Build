@@ -1,0 +1,11 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"Props/metalduct001a"
+	"$surfaceprop"	"metal"
+	"$color" "[0.850 0.964 0.850]"
+	"$bumpmap" "Props/metalduct001a_normal"
+	"$envmap" "env_cubemap"
+"$envmaptint" "[.2 .2 .2 ]"
+	"$normalmapalphaenvmapmask" 1
+	"%keywords" "tf"
+}

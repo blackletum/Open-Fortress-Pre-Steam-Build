@@ -1,0 +1,11 @@
+"UnlitGeneric"
+{
+      "$basetexture" "HUD/medals/headshot_medal"
+      "$translucent" "1"
+
+      "$ignorez" "1"
+		"$distancealpha" "0"
+		"$vertexalpha" "1"
+
+
+}

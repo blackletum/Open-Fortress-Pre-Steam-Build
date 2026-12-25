@@ -1,0 +1,14 @@
+WorldVertexTransition
+{
+	$basetexture "wood/wood_bridge001"
+	$surfaceprop wood
+
+	$basetexture2 "nature/snow_full001"
+	$bumpmap2 "nature/snow_full001_normal"
+	$surfaceprop2 snow
+
+	"$normalmapalphaenvmapmask" 1
+	"$blendmodulatetexture" "wood/wood_floor001_blendmask"
+
+	%keywords "tf, snow"
+}

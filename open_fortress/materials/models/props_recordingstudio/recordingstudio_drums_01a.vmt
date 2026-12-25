@@ -1,0 +1,14 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/props_recordingstudio/recordingstudio_drums_01a"
+	"$bumpmap" "models/props_recordingstudio/recordingstudio_drums_01a_normal"
+
+	"$phong" "1"
+	"$phongexponent" "30"
+	"$phongboost" "2"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$bumpmapalphaphongmask" "1"
+
+	"$envmap" "cubemaps/cubemap_sheen001"
+	"$envmaptint" "[.5 .5 .5]"
+}

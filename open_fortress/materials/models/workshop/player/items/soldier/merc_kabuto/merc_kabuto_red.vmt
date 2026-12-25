@@ -1,0 +1,22 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base.vmt"
+	
+	insert
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/merc_kabuto/merc_kabuto"
+		"$bumpmap"		"models/workshop/player/items/soldier/merc_kabuto/merc_kabuto_nm"
+		
+		"$phong"		"1"
+		"$phongexponent"		"24.000000"
+		"$phongboost"		"1.000000"
+		"$phongfresnelranges"		"[.25 .5 1]"
+		"$rimlight"		"1"
+		"$rimlightexponent"		"4"
+		"$rimlightboost"		"2"
+		
+		"$color2"		"{ 184 56 59 }"
+	}
+}
+
+

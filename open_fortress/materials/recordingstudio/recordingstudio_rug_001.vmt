@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"recordingstudio/recordingstudio_rug_001"
+	"%keywords" "tf"
+        "$decal" "1"
+        "$translucent" "1"
+}

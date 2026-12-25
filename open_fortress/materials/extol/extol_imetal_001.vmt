@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "extol/extol_imetal_001"
+	"$bumpmap" "Metal/Imetal001_normal"
+	"$surfaceprop" "metal"
+	"%keywords" "tf"
+}

@@ -1,0 +1,11 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"47"
+		{
+			"weaponname"	"tf_weapon_gib"
+			"Model"		""
+		}
+	}
+}

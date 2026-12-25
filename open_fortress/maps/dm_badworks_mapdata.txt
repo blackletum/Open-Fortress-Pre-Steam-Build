@@ -1,0 +1,16 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"1"
+		{
+			"weaponname"	"tf_weapon_medigun"
+			"Model"		"models/bots/scout_boss/bot_scout_boss.mdl"
+		}
+		"2"
+		{
+			"weaponname"	"tf_weapon_bottle"
+			"Model"		"models/weapons/c_models/c_bottle/c_bottle.mdl"
+		}
+	}
+}

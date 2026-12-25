@@ -1,0 +1,11 @@
+"vertexLitGeneric"
+{
+	"$basetexture" "models/props_moonbase/grate_melted_01"
+
+	$translucent 1
+
+//	$selfillum 1
+//	$selfillummask "models/props_moonbase/grate_melted_01_emissive"
+
+	$surfaceprop metalgrate
+}

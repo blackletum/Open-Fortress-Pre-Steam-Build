@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"props/plasticwall002a"
+	"%keywords" "tf"
+        "$color" "{25 30 35}"
+        "$surfaceprop" "plastic"
+}

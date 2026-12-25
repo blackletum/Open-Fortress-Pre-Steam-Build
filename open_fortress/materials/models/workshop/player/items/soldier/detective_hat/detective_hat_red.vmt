@@ -1,0 +1,23 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base.vmt"
+	
+	insert
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/detective_hat/detective_hat_red"
+
+		"$phong" "1"
+		//"$phongexponent" "24"
+		//"$phongexponenttexture" "models\player\mercenary/mercenary_exponent"
+		"$phongboost" "1"	
+		"$phongfresnelranges"	"[.3 1 8]"
+		"$halflambert" "0"
+		
+		"$rimlight" "1"												// To enable rim lighting (requires phong)
+		"$rimlightexponent" "4"										// Exponent for phong component of rim lighting	
+		"$rimlightboost" "1"										// Boost for ambient cube component of rim lighting
+		"$rimmask" "1"  
+		
+		"$ambientocclusion" "1"
+	}
+}

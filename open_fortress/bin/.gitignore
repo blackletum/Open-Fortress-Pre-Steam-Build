@@ -1,0 +1,13 @@
+# windows dbgs
+client.pdb
+server.pdb
+game_shader_*.pdb
+# linux client bins
+client.so
+client.so.dbg
+game_shader_dx9.so
+# linux server dbgs
+server.so.dbg
+# miscs
+*.bat
+*.lib

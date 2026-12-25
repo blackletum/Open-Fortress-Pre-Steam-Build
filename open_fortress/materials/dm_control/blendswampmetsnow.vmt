@@ -1,0 +1,16 @@
+"WorldVertexTransition"
+{
+	"$basetexture" "swamp/metal/swampmetal001"
+	"$basetexture2" "Nature/snow_full001"
+	"%tooltexture" "swamp/metal/swampmetal001"
+	"$blendmodulatetexture" "Nature/snowwall_blendmask"
+	"$bumpmap" "Metal/Imetal001_normal"
+	"$bumpmap2" "Nature/snow_full001_normal"
+	"%keywords" "tf"
+	"$ssbump" "1"
+	"$surfaceprop" "metal"
+	"$surfaceprop2" "dirt"
+
+
+}
+ 

@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/maps/dm_blacksite/water/water_sawmill_744_-294_8.vmt"
+	"insert"
+	{
+		"$waterdepth"		"24"
+	}
+}

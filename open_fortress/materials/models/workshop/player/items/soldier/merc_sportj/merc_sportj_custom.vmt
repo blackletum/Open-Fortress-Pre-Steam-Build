@@ -1,0 +1,33 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base_predefined_phong.vmt"
+
+	replace
+	{
+		"$phongexponent" "24"
+	}
+
+	insert
+	{	
+		"$basetexture"		"models/workshop/player/items/soldier/merc_sportj/merc_sportj"
+		"$bumpmap"		"models/workshop/player/items/soldier/merc_sportj/merc_sportjn"
+		"$colortint_temp"		"{ 0 0 0 }"
+		"$colortint_adjust"		"0.94"
+		
+		"$blendtintbybasealpha"		"1"
+
+		"proxies"
+		{
+			"ItemTintColor"
+			{
+				"resultVar"		"$colortint_temp"
+			}
+			"Multiply"
+			{
+				"srcVar1"		"$colortint_temp"
+				"srcVar2"		"$colortint_adjust"
+				"resultVar"		"$color2"
+			}
+		}
+	}
+}

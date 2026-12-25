@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "Props/monitor_world_beta"
+	"$selfillum" 1
+	"$surfaceprop" "glass"
+	"%keywords" "tf"
+}

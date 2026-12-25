@@ -1,0 +1,17 @@
+"Patch"
+{
+	include "materials/models/player/items/of_cosmetic_base.vmt"
+
+	insert
+	{	
+		"$blendtintbybasealpha"		"1"
+
+		"Proxies"
+		{
+			"ItemTintColor"
+			{
+				"resultVar"		"$color2"
+			}
+		}
+	}
+}

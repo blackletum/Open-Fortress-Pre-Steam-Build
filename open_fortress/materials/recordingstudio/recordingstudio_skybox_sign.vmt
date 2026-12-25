@@ -1,0 +1,7 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"recordingstudio/recordingstudio_skybox_sign"
+	"%keywords" "tf"
+        "$translucent" "1"
+        "$nodecal" "1"
+}

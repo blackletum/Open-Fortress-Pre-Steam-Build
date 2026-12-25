@@ -1,0 +1,6 @@
+"LightMappedGeneric"
+{
+	"$basetexture"	"recordingstudio/recordingstudio_ceiling_001"
+        "$surfaceprop" "ceiling_tile"
+	"%keywords" "tf"
+}

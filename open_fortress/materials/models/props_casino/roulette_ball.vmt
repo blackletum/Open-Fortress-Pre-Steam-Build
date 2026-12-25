@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models/props_casino/roulette_wheel"
+
+	"$phong" "1"
+	"$phongexponent" "50"
+	"$phongboost" "5"
+	"$phongfresnelranges" "[0.25 0.5 1]"
+	"$basemapalphaphongmask" "1"
+	"$lightwarptexture" "models\props_vehicles\pickup_lightwarp"
+
+}

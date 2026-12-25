@@ -1,0 +1,28 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base_predefined_phong.vmt"
+
+	insert
+	{	
+		"$basetexture"		"models/workshop/player/items/soldier/merc_shirt/merc_shirt"
+		"$bumpmap"		"models/workshop/player/items/soldier/merc_shirt/merc_shirtn"
+		"$colortint_temp"		"{ 0 0 0 }"
+		"$colortint_adjust"		"0.8"
+		
+		"$blendtintbybasealpha"		"1"
+
+		"proxies"
+		{
+			"ItemTintColor"
+			{
+				"resultVar"		"$colortint_temp"
+			}
+			"Multiply"
+			{
+				"srcVar1"		"$colortint_temp"
+				"srcVar2"		"$colortint_adjust"
+				"resultVar"		"$color2"
+			}
+		}
+	}
+}

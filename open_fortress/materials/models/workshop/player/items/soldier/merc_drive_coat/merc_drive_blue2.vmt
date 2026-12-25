@@ -1,0 +1,21 @@
+"Patch"
+{
+	include "materials/models/workshop/player/items/soldier/merc_drive_coat/merc_drive_custom2.vmt"
+	
+	replace
+	{
+		"proxies"
+		{
+			"Multiply"
+			{
+				"srcVar1"		"$default_color"
+				"resultVar"		"$color2"
+			}
+		}
+	}
+
+	insert
+	{	
+		"$default_color"	"{ 88 133 162 }"
+	}
+}

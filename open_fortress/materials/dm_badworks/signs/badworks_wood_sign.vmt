@@ -1,0 +1,6 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "dm_badworks/signs/badworks_wood_sign"
+	"%keywords" "tf of badworks sign signs wood"
+	"$translucent" 1
+}

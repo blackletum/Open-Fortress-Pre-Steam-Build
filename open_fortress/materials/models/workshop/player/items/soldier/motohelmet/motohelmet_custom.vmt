@@ -1,0 +1,12 @@
+"Patch"
+{
+	include "materials\models/player/items/cosmetic_colorable_predefined_phong.vmt"
+
+  	insert
+	{    
+		"$basetexture" "models/workshop/player/items/soldier/motohelmet/Material_diffuse"
+		"$bumpmap" "models/workshop/player/items/soldier/motohelmet/Material_normal"
+		"$phongexponenttexture" "models/workshop/player/items/soldier/motohelmet/Material_expmask"
+		"$color2" "models/workshop/player/items/soldier/motohelmet/Material_PlayerColor"
+	}
+}

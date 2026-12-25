@@ -1,0 +1,2590 @@
+// ------------------------------------------------------------------------------------ //
+// Louie Ficknit from Tomb Fetus
+// ------------------------------------------------------------------------------------ //
+
+//------------
+// FRAGS LEFT
+//------------
+"Louie.FragsLeft1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_01.mp3"
+}
+
+"Louie.FragsLeft2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_02.mp3"
+}
+
+"Louie.FragsLeft3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_03.mp3"
+
+}
+
+"Louie.FragsLeft4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_04.mp3"
+}
+
+"Louie.FragsLeft5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_05.mp3"
+}
+
+"Louie.FragsLeft10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_fragsleft_10.mp3"
+}
+
+//------------
+// COUNTDOWN
+//------------
+"Louie.CountDown1"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_01.mp3"
+}
+"Louie.CountDown2"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_02.mp3"
+}
+"Louie.CountDown3"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_03.mp3"
+}
+"Louie.CountDown4"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_04.mp3"
+}
+"Louie.CountDown5"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_05.mp3"
+}
+"Louie.CountDown6"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_06.mp3"
+}
+"Louie.CountDown7"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_07.mp3"
+}
+"Louie.CountDown8"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_08.mp3"
+}
+"Louie.CountDown9"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_09.mp3"
+}
+"Louie.CountDown10"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_10.mp3"
+}
+
+//------------
+// ROUND END
+//------------ 
+"Louie.RoundEnds10seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_timeleft_10sec.mp3"
+}
+"Louie.RoundEnds1seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_01.mp3"
+}
+"Louie.RoundEnds2seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_02.mp3"
+}
+"Louie.RoundEnds3seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_03.mp3"
+}
+"Louie.RoundEnds4seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_04.mp3"
+}
+"Louie.RoundEnds5seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_countdown_05.mp3"
+}
+"Louie.RoundEnds30seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_timeleft_30sec.mp3"
+}
+"Louie.RoundEnds60seconds"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_timeleft_1min.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_timeleft_1min_alt.mp3"
+	}
+}
+"Louie.RoundEnds5minutes"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"wave"			")vo/announcer_louieficknit/announcer_timeleft_5mins.mp3"
+}
+//------------------------
+// Deathmatch Join screen, calls out the gamemode
+//------------------------
+"Louie.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+	"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch01.mp3"
+	"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch02.mp3"
+	"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch03.mp3"
+	}
+}
+//------------------
+// Prepare to Fight
+//------------------
+"Louie.DMRoundPrepare"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_preparetofight06.mp3"
+	}
+}
+//-------------
+// Round Start
+//-------------
+"Louie.DMRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go06.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_roundstart_go07.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// START OF POWERUPS
+//------------------------------------//
+////////////////////////////////////////
+//---------------------------
+// Generic Powerups Incoming
+//---------------------------
+"Louie.PowerupsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_incoming03.mp3"
+	}
+}
+//-------------------------
+// Generic Powerup Spawned
+//-------------------------
+"Louie.Generic"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_spawn03.mp3"
+	}
+}
+//-------------------------------
+// Generic Powerup Taken (Other)
+//-------------------------------
+"Louie.GenericTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_enemy02.mp3"
+	}
+}
+//------------------------------
+// Generic Powerup Taken (Self)
+//------------------------------
+"Louie.GenericTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_player03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_acquired_player04.mp3"
+	}
+}
+//-------------------------------
+// Generic Powerup Dropped
+//-------------------------------
+"Louie.GenericDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_dropped02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_generic_dropped03.mp3"
+	}
+}
+//------------------------------------//
+// 				Berserk
+//------------------------------------//
+//------------------
+// Berserk Incoming
+//------------------
+"Louie.BerserkIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_incoming02.mp3"
+	}
+}
+//-----------------
+// Berserk Spawned
+//-----------------
+"Louie.Berserk"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn06.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_spawn07.mp3"
+	}
+}
+//-----------------------
+// Berserk Taken (Other)
+//-----------------------
+"Louie.BerserkTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_enemy02.mp3"
+	}
+}
+//----------------------
+// Berserk Taken (Self)
+//----------------------
+"Louie.BerserkTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_player03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_acquired_player04.mp3"
+	}
+}
+//-----------------
+// Berserk Dropped
+//-----------------
+"Louie.BerserkDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerup_berserk_dropped01.mp3"
+}
+//------------------------------------//
+// 				CRITS
+//------------------------------------//
+//-----------------
+// Crits Incoming
+//-----------------
+"Louie.CritsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_incoming01.mp3"
+	}
+}
+//---------------
+// Crits Spawned
+//---------------
+"Louie.Crits"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_spawn03.mp3"
+	}
+}
+//---------------------
+// Crits Taken (Other)
+//---------------------
+"Louie.CritTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_enemy02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_enemy03.mp3"
+	}
+}
+//--------------------
+// Crits Taken (Self)
+//--------------------
+"Louie.CritTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_acquired_player03.mp3"
+	}
+}
+//---------------
+// Crits Dropped
+//---------------
+"Louie.CritsDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_dropped02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_crit_dropped03.mp3"
+	}
+}
+//------------------------------------//
+// 				SHIELD
+//------------------------------------//
+//-----------------
+// Shield Incoming
+//-----------------
+"Louie.ShieldIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_incoming03.mp3"
+	}
+}
+//----------------
+// Shield Spawned
+//----------------
+"Louie.Shield"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_spawn06.mp3"
+	}
+}
+//----------------------
+// Shield Taken (Other)
+//----------------------
+"Louie.ShieldTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_enemy02.mp3"
+	}
+}
+//---------------------
+// Shield Taken (Self)
+//---------------------
+"Louie.ShieldTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_player03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_acquired_player04.mp3"
+	}
+}
+//----------------
+// Shield Dropped
+//----------------
+"Louie.ShieldDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_dropped02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_shield_dropped03.mp3"
+	}
+}
+//------------------------------------//
+// 				HASTE
+//------------------------------------//
+//----------------
+// Haste Incoming
+//----------------
+"Louie.HasteIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_incoming03.mp3"
+	}
+}
+//---------------
+// Haste Spawned
+//---------------
+"Louie.Haste"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_spawn06.mp3"
+	}
+}
+//---------------------
+// Haste Taken (Self)
+//---------------------
+"Louie.HasteTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_acquired_player03.mp3"
+	}
+}
+//--------------------
+// Haste Taken (Other)
+//--------------------
+"Louie.HasteTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_acquired_enemy02.mp3"
+	}
+}
+//---------------
+// Haste Dropped
+//---------------
+"Louie.HasteDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_haste_dropped02.mp3"
+	}
+}
+//------------------------------------//
+// 			INVISIBILITY
+//------------------------------------//
+//-----------------------
+// Invisibility Incoming
+//-----------------------
+"Louie.InvisibilityIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_incoming02.mp3"
+	}
+}
+//----------------------
+// Invisibility Spawned
+//----------------------
+"Louie.Invisibility"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_spawn05.mp3"
+	}
+}
+//---------------------------
+// Invisibility Taken (Self)
+//---------------------------
+"Louie.InvisibilityTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_acquired_player02.mp3"
+	}
+}
+//----------------------------
+// Invisibility Taken (Other)
+//----------------------------
+"Louie.InvisibilityTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_acquired_enemy02.mp3"
+	}
+}
+//----------------------
+// Invisibility Dropped
+//----------------------
+"Louie.InvisibilityDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_invis_dropped02.mp3"
+	}
+}
+//------------------------------------//
+// 			MEGAHEALTH
+//------------------------------------//
+//---------------------
+// Megahealth Incoming
+//---------------------
+"Louie.MegahealthIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_incoming03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_incoming04.mp3"
+	}
+}
+//--------------------
+// Megahealth Spawned
+//--------------------
+"Louie.Megahealth"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn06.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_spawn07.mp3"
+	}
+}
+//------------------------
+// Megahealth Taken (Self)
+//------------------------
+"Louie.MegahealthTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_player06.mp3"
+	}
+}
+//-------------------------
+// Megahealth Taken (Other)
+//------------------------- 
+"Louie.MegahealthTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_enemy02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_enemy03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_enemy04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerup_megahealth_acquired_enemy05.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// END OF POWERUPS
+//------------------------------------//
+////////////////////////////////////////
+
+////////////////////////////////////////
+//------------------------------------//
+// START OF SUPER WEAPONS
+//------------------------------------//
+////////////////////////////////////////
+
+//------------------------------------//
+// 				GENERIC
+//------------------------------------//
+//--------------------------------
+// Generic Super-Weapons Incoming
+//--------------------------------
+"Louie.SuperWeaponsIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_incoming03.mp3"
+	}
+}
+//------------------------------
+// Generic Super-Weapons Spawned
+//------------------------------
+"Louie.SuperWeaponSpawned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_spawn01.mp3"
+}
+//-------------------------------------
+// Generic Super-Weapons Taken (Other)
+//-------------------------------------
+"Louie.SuperWeaponTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_acquired_enemy01.mp3"
+}
+//-------------------------------------
+// Generic Super-Weapons Taken (Self)
+//-------------------------------------
+"Louie.SuperWeaponTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_acquired_player01.mp3"
+}
+//-------------------------------
+// Generic Super-Weapons Dropped
+//-------------------------------
+"Louie.SuperWeaponDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerweapon_generic_dropped01.mp3"
+}
+//------------------------------------//
+// 				 G.I.B
+//------------------------------------//
+//---------------------------
+// GIB Super-Weapon Incoming
+//---------------------------
+"Louie.GIBIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_incoming02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_incoming03.mp3"
+	}
+}
+//--------------------------
+// GIB Super-Weapon Spawned
+//--------------------------
+"Louie.GIBSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_spawn04.mp3"
+	}
+}
+//-------------------------------
+// GIB Super-Weapon Taken (Self)
+//-------------------------------
+"Louie.GIBTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_acquired_player02.mp3"
+	}
+}
+//--------------------------------
+// GIB Super-Weapon Taken (Other)
+//--------------------------------
+"Louie.GIBTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_acquired_enemy02.mp3"
+	}
+}
+//--------------------------
+// GIB Super-Weapon Dropped
+//--------------------------
+"Louie.GIBDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_mlg_dropped02.mp3"
+	}
+}
+//------------------------------------//
+// 			QUAD-LAUNCHER
+//------------------------------------//
+//----------------------------
+// Quad Super-Weapon Incoming
+//----------------------------
+"Louie.QuadIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_incoming02.mp3"
+	}
+}
+//---------------------------
+// Quad Super-Weapon Spawned
+//---------------------------
+"Louie.QuadSpawn"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_spawn02.mp3"
+	}
+}
+//--------------------------------
+// Quad Super-Weapon Taken (Self)
+//--------------------------------
+"Louie.QuadTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_acquired_player02.mp3"
+	}
+}
+//---------------------------------
+// Quad Super-Weapon Taken (Other)
+//---------------------------------
+"Louie.QuadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_acquired_enemy02.mp3"
+	}
+}
+//---------------------------
+// Quad Super-Weapon Dropped
+//---------------------------
+"Louie.QuadDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_powerweapon_quadlauncher_dropped01.mp3"
+}
+//------------------------------------//
+// 				RIPPER
+//------------------------------------//
+
+//------------------------------
+// Ripper Super-Weapon Incoming
+//------------------------------
+"Louie.RipperIncoming"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_incoming01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_incoming02.mp3"
+	}
+}
+
+//-----------------------------
+// Ripper Super-Weapon Spawned
+//-----------------------------
+"Louie.RipperSpawned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+		"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_spawn01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_spawn02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_spawn03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_spawn04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_spawn05.mp3"
+	}
+}
+//----------------------------------
+// Ripper Super-Weapon Taken (Self)
+//----------------------------------
+"Louie.RipperTakenSelf"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_acquired_player01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_acquired_player02.mp3"
+	}
+}
+//-----------------------------------
+// Ripper Super-Weapon Taken (Other)
+//-----------------------------------
+"Louie.RipperTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_acquired_enemy01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_acquired_enemy02.mp3"
+	}
+}
+//-----------------------------
+// Ripper Super-Weapon Dropped
+//-----------------------------
+"Louie.RipperDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_dropped01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_powerweapon_sawballista_dropped02.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// END OF SUPER WEAPONS
+//------------------------------------//
+////////////////////////////////////////
+
+//------------
+// Dominating, as in, the TF2 Domination
+//------------
+"Louie.IsDominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating04.mp3"
+	}
+}
+
+"Louie.GotDominated"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_140dB"
+	"rndwave"
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_medal_telefragged05.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_medal_telefragged06.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// START OF MEDALS
+//------------------------------------//
+////////////////////////////////////////
+//-----------
+// Dominating ( killstreak )
+//-----------
+"Louie.Dominating"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_dominating04.mp3"
+	}
+}
+//-----------
+// Excellent
+//-----------
+"Louie.Excellent"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill06.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_doublekill07.mp3"
+	}
+}
+//-----------
+// Holy Shit
+//-----------
+"Louie.HolyShit"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_holyshit01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_holyshit02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_holyshit03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_holyshit04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_holyshit05.mp3"
+	}
+}
+//----------
+// Headshot
+//----------
+"Louie.Headshot"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_headshot01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_headshot02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_headshot03.mp3"
+	}
+}
+//----------
+// Kamikaze
+//----------
+"Louie.Kamikaze"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_kamikaze01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_kamikaze02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_kamikaze03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_kamikaze04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_kamikaze05.mp3"
+	}
+}
+//-------------
+// Telefragged
+//-------------
+"Louie.Perforated"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_telefragged06.mp3"
+	}
+}
+//---------
+// Perfect
+//---------
+"Louie.Perfect"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_perfect01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_perfect02.mp3"
+	}
+}
+//-----------
+// MultiKill
+//-----------
+"Louie.MultiKill"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_multikill01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_multikill02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_multikill03.mp3"
+	}
+}
+//--------------
+// KillingSpree
+//--------------
+"Louie.KillingSpree"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_killingspree01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_killingspree02.mp3"
+	}
+}
+//-----------
+// UltraKill
+//-----------
+"Louie.UltraKill"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_ultrakill01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_ultrakill02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_ultrakill03.mp3"
+	}
+}
+//---------
+// Rampage
+//---------
+"Louie.Rampage"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_rampage01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_rampage02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_rampage03.mp3"
+	}
+}
+//-------------
+// Unstoppable
+//-------------
+"Louie.Unstoppable"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_unstoppable01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_unstoppable02.mp3"
+	}
+}
+//---------
+// GodLike
+//---------
+"Louie.GodLike"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_godlike01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_godlike02.mp3"
+	}
+}
+//------------------
+// Powerup Massacre
+//------------------
+"Louie.PowerupMassacre"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_powerupmassacre01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_powerupmassacre02.mp3"
+	}
+}
+//--------------
+// Show Stopper
+//--------------
+"Louie.ShowStopper"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_showstopper01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_showstopper02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_showstopper03.mp3"
+	}
+}
+//--------
+// Denied
+//--------
+"Louie.Denied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_denied01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_denied02.mp3"
+	}
+}
+//---------------
+// Party Breaker
+//---------------
+"Louie.PartyBreaker"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_partybreaker01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_partybreaker02.mp3"
+	}
+}
+//-------------
+// Humiliation
+//-------------
+"Louie.Humiliation"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_humiliation01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_humiliation02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_humiliation03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_humiliation04.mp3"
+	}
+}
+//------------
+// Impressive
+//------------
+"Louie.Impressive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_impressive01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_impressive02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_impressive03.mp3"
+	}
+}
+//-------------
+// First Blood
+//-------------
+"Louie.FirstBlood"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_firstblood01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_firstblood02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_firstblood03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_firstblood04.mp3"
+	}
+}
+//--------
+// Midair
+//--------
+"Louie.Midair"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_midair01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_midair02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_midair03.mp3"
+	}
+}
+//---------
+// Got Revenge
+//---------
+"Louie.GotRevenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge06.mp3"
+	}
+}
+//---------
+// Someone got revenge on you
+//---------
+"Louie.Revenge"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge05.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_medal_revenge06.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// END OF MEDALS
+//------------------------------------//
+////////////////////////////////////////
+
+// ////// //
+// ------ //
+//  Lead  //
+// ------ //
+// ////// // 
+
+//------------
+// Lead Taken
+//------------
+"Louie.DM.LeadTaken"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_player_takelead.mp3"
+}
+//-----------
+// Lead Lost
+//-----------
+"Louie.DM.LeadLost"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_player_lostlead.mp3"
+}
+//-----------
+// Lead Tied
+//-----------
+"Louie.DM.LeadTied"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"wave"			")vo/announcer_louieficknit/announcer_player_tiedlead.mp3"
+}
+
+//-----------
+// Team took lead
+//-----------
+"Louie.DM.YourTeamTookLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_team_takelead01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_team_takelead02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_team_takelead03.mp3"
+	}
+}
+//-----------
+// Team lost lead
+//-----------
+"Louie.DM.YourTeamLostLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_team_lostlead01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_team_lostlead02.mp3"
+	}
+}
+//-----------
+// Your team just tied!
+//-----------
+"Louie.DM.YourTeamTiedLead"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_team_tied01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_team_tied02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_team_tied03.mp3"
+	}
+}
+// /////////// //
+// ----------- //
+//  Arena/LMS  //
+// ----------- //
+// /////////// // 
+
+"Louie.AM_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_140dB"
+	"rndwave"			
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_infection_lastmanalive01.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_infection_lastmanalive02.mp3"
+	}
+}
+
+// /////////// //
+// ----------- //
+//  Infection  //
+// ----------- //
+// /////////// // 
+
+//-----------------------
+// Infection Round Start
+//-----------------------
+"Louie.InfRoundStart"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_infection_roundstart01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_roundstart02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_roundstart03.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_roundstart04.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_roundstart05.mp3"
+	}
+}
+//--------------------
+// Infection Last man
+//--------------------
+"Louie.Inf_LastManAlive"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"			"PITCH_NORM"
+	"soundlevel"	"SNDLVL_140dB"
+	"rndwave"			
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_infection_lastmanalive01.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_infection_lastmanalive02.mp3"
+	}
+}
+
+//---------------------
+// Survivors Win (LSM)
+//---------------------
+"Louie.LastManWon"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_infection_survivorvictory01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_survivorvictory02.mp3"
+	}
+}
+//---------------
+// Survivors Win
+//---------------
+"Louie.SurvivorsWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_infection_survivorvictory01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_survivorvictory02.mp3"
+	}
+}
+//---------------
+// Zombies Win
+//---------------
+"Louie.ZombiesWin"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_infection_zombievictory01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_infection_zombievictory02.mp3"
+	}
+}
+// /////////// //
+// ----------- //
+//  Gamemodes  //
+// ----------- //
+// /////////// //
+
+//----------------
+// 3Wave Gamemode
+//----------------
+"Louie.3Wave" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_3wave01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_3wave02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_3wave03.mp3"
+	}
+}
+//--------------
+// CTF Gamemode
+//--------------
+"Louie.CTF" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_ctf01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_ctf02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_ctf03.mp3"
+	}
+}
+//-------------
+// DM Gamemode
+//-------------
+"Louie.Deathmatch" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_deathmatch03.mp3"
+	}
+}
+//---------------
+// DUEL Gamemode
+//---------------
+"Louie.Duel" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_duel01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_duel02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_duel03.mp3"
+	}
+}
+//-----------------
+// ESCORT Gamemode
+//-----------------
+"Louie.Escort" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_hunted01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_hunted02.mp3"
+	}
+}
+//-------------
+// PD Gamemode
+//-------------
+"Louie.PlayerDestruction" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_pd01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_pd02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_pd03.mp3"
+	}
+}
+//---------------
+// PUSH Gamemode
+//---------------
+"Louie.Push" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_push01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_push02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_push03.mp3"
+	}
+}
+//--------------
+// TDM Gamemode
+//--------------
+"Louie.TDM" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_teamdeathmatch01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_teamdeathmatch02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_teamdeathmatch03.mp3"
+	}
+}
+
+// /////// //
+// ------- //
+// Mutator //
+// ------- //
+// /////// //
+
+//--------------------
+// INFECTION Mutator
+//--------------------
+"Louie.Infection" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_infection01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_infection02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_infection03.mp3"
+	}
+}
+//--------------------
+// INSTAGIB Mutator
+//--------------------
+"Louie.Instagib" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_instagib01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_instagib02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_instagib03.mp3"
+	}
+}
+//--------------------
+// ARENA/LMS Mutator
+//--------------------
+"Louie.LastManStanding" 
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+	
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_mode_lms01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_lms02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_mode_lms03.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// START OF CTF
+//------------------------------------//
+////////////////////////////////////////
+
+//-------------------------------
+// Dropped the Flag (Enemy Team)
+//-------------------------------
+"Louie.CaptureFlag.EnemyDropped" // Enemy Dropped the flag
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag3.mp3"
+	}
+}
+//-----------------------------
+// Dropped the Flag (Own Team)
+//-----------------------------
+"Louie.CaptureFlag.TeamDropped"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag3.mp3"
+	}
+}
+//------------------------------
+// Stolen the Flag (Enemy Team)
+//------------------------------
+"Louie.CaptureFlag.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyhasflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyhasflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyhasflag3.mp3"
+	}
+}
+//----------------------------
+// Stolen the Flag (Own Team)
+//----------------------------
+"Louie.CaptureFlag.TeamStolen"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamhasflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamhasflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamhasflag3.mp3"
+	}
+}
+//-----------------------------
+// Flag has Return (Enemy Team)
+//-----------------------------
+"Louie.CaptureFlag.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn3.mp3"
+	}
+}
+//----------------------------
+// Flag has Return (Own Team)
+//----------------------------	
+"Louie.CaptureFlag.TeamReturned"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn3.mp3"
+	}
+}
+//--------------------------------
+// Captured the Flag (Enemy Team)
+//--------------------------------
+"Louie.CaptureFlag.EnemyCaptured" // Enemy has Capped
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemycapturedflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemycapturedflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemycapturedflag3.mp3"
+	}
+}
+//-----------------------------
+// Captured the Flag (Own Team)
+//-----------------------------
+"Louie.CaptureFlag.TeamCaptured"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag3.mp3"
+	}
+}
+//-----------------------------------------
+// Captured the Flag (Own Team) (Excited?)
+//-----------------------------------------
+"Louie.CaptureFlag.TeamCapturedExcited" // Used for... Mannpower??
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamcapturedflag3.mp3"
+	}
+}
+
+//-------------------------------
+// Ball was Dropped (Enemy Team)
+//-------------------------------
+"Louie.Resource.EnemyDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemydropflag3.mp3"
+	}
+}
+//-----------------------------
+// Ball was Dropped (Own Team)
+//-----------------------------
+"Louie.Resource.TeamDropped"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_playerdropflag3.mp3"
+	}
+}
+//------------------------------
+// Ball was Stolen (Enemy Team)
+//------------------------------
+"Louie.Resource.EnemyStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken03.mp3"
+	}
+}
+//-----------------------------
+// Ball was Stolen (Own Team)
+//-----------------------------
+"Louie.Resource.TeamStolen"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken01.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken02.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_push_balltaken03.mp3"
+	}
+}
+//--------------------------------
+// Ball was returned (Enemy Team)
+//--------------------------------
+"Louie.Resource.EnemyReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_enemyflagreturn3.mp3"
+	}
+}
+//------------------------------
+// Ball was returned (Own Team)
+//------------------------------
+"Louie.Resource.TeamReturned"
+{
+	"channel"		"CHAN_VOICE"
+	"volume"		"VOL_NORM"
+	"pitch"			"PITCH_NORM"
+
+	"soundlevel"	"SNDLVL_140dB"
+
+	"rndwave"
+	{
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn1.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn2.mp3"
+		"wave"			")vo/announcer_louieficknit/announcer_ctf_teamflagreturn3.mp3"
+	}
+}
+////////////////////////////////////////
+//------------------------------------//
+// END OF CTF
+//------------------------------------//
+////////////////////////////////////////
+// Misc
+
+//-------
+// Laugh
+//-------
+"Louie.Laugh"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_140dB"
+	"rndwave"
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_laugh01.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_laugh02.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_laugh03.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_laugh04.mp3"
+	}
+}
+//------------
+// Gotta Hurt
+//------------
+"Louie.ThatsGottaHurt"
+{
+	"channel"		"CHAN_VOICE2"
+	"volume"		"1.000"
+	"pitch"		"PITCH_NORM"
+	"soundlevel"		"SNDLVL_140dB"
+	"rndwave"
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_medal_telefragged05.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_medal_telefragged06.mp3"
+	}
+}
+//---------------
+// Your Team Own
+//---------------
+"Louie.Game.YourTeamWon"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"	"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory01.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory02.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory03.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory04.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory05.mp3"		
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory06.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory07.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_victory08.mp3"
+	}
+}
+//----------------
+// Your Team Lost
+//----------------
+"Louie.Game.YourTeamLost"
+{
+	"channel"	"CHAN_AUTO"
+	"volume"	"1"
+	"soundlevel"	"SNDLVL_140dB"
+	"pitch"		"PITCH_NORM"
+
+	"rndwave"
+	{
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_failure01.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_failure02.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_failure03.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_failure04.mp3"
+		"wave"		")vo/announcer_louieficknit/announcer_matchresult_failure05.mp3"
+	}
+}
+
+

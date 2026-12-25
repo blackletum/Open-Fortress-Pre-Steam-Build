@@ -1,0 +1,26 @@
+"announcers"
+{
+	"name" "Benja"
+	"game_sounds"	"scripts/game_sounds_announcer_benja.txt"
+	
+	"gamemodes"
+	{
+		"CTF"      "1"
+		"CP"       "1"
+		"PL"       "0"
+		"ARENA"    "1"
+		"MVM"      "0"
+		"RD"       "0"
+		"PASSTIME" "0"
+		"PD"       "1"
+		"ESC"      "0"
+		"DM"       "1"
+		"TDM"      "1"
+		"DOM"      "1"
+		"GG"       "1"
+		"3WAVE"    "1"
+		"INF"      "1"
+		"JUG"      "1"
+		"DUEL"     "1"
+	}
+}

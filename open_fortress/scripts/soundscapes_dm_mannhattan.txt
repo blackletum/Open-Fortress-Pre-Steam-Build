@@ -1,0 +1,771 @@
+// DSP Effects
+// 0 : "Normal (off)"
+// 1 : "Generic"
+// 2 : "Metal Small"
+// 3 : "Metal Medium"
+// 4 : "Metal Large"
+// 5 : "Tunnel Small"
+// 6 : "Tunnel Medium"
+// 7 : "Tunnel Large"
+// 8 : "Chamber Small"
+// 9 : "Chamber Medium"
+// 10: "Chamber Large"
+// 11: "Bright Small"
+// 12: "Bright Medium"
+// 13: "Bright Large"
+// 14: "Water 1"
+// 15: "Water 2"
+// 16: "Water 3"
+// 17: "Concrete Small"
+// 18: "Concrete Medium"
+// 19: "Concrete Large"
+// 20: "Big 1"
+// 21: "Big 2"
+// 22: "Big 3"
+// 23: "Cavern Small"
+// 24: "Cavern Medium"
+// 25: "Cavern Large"
+// 26: "Weirdo 1"
+// 27: "Weirdo 2"
+// 28: "Weirdo 3"
+
+//	ATTN_NONE		0.0f	
+//	ATTN_NORM		0.8f	75dB
+//	ATTN_IDLE		2.0f	60dB
+//	ATTN_STATIC		1.25f	66dB
+//	ATTN_RICOCHET	1.5f	65dB
+//	ATTN_GUNFIRE	0.27f	140dB
+
+//	SNDLVL_50dB		= 50,	// 3.9
+//	SNDLVL_55dB		= 55,	// 3.0
+//	SNDLVL_IDLE		= 60,	// 2.0
+//	SNDLVL_TALKING	= 60,	// 2.0
+//	SNDLVL_60dB		= 60,	// 2.0
+//	SNDLVL_65dB		= 65,	// 1.5
+//	SNDLVL_STATIC	= 66,	// 1.25
+//	SNDLVL_70dB		= 70,	// 1.0
+//	SNDLVL_NORM		= 75,
+//	SNDLVL_75dB		= 75,	// 0.8
+//	SNDLVL_80dB		= 80,	// 0.7
+//	SNDLVL_85dB		= 85,	// 0.6
+//	SNDLVL_90dB		= 90,	// 0.5
+//	SNDLVL_95dB		= 95,
+//	SNDLVL_100dB	= 100,	// 0.4
+//	SNDLVL_105dB	= 105,
+//	SNDLVL_120dB	= 120,
+//	SNDLVL_130dB	= 130,
+//	SNDLVL_GUNFIRE	= 140,	// 0.27
+//	SNDLVL_140dB	= 140,	// 0.2
+//	SNDLVL_150dB	= 150,	// 0.2
+
+
+"Mannhattan.inside_spawn"
+{
+	"dsp"	"17"
+	
+	"playlooping"
+	{
+		"volume"	".75"
+		"pitch"		"100"
+		"wave"		"ambient/indoors.wav"
+	}
+
+	"playlooping"
+	{
+		"volume"	".15"
+		"pitch"		"100"
+		"wave"		"ambient/lighthum.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"	".25"
+		"pitch"		"100"
+		"wave"		"ambient/underground.wav"
+	}
+}
+
+
+"Mannhattan.spawn_foyer"
+{
+	"dsp"	"18"
+	
+	"playlooping"
+	{
+		"volume"	".4"
+		"pitch"		"100"
+		"wave"		"ambient/indoors.wav"
+	}
+	
+		"playlooping"
+	{
+		"volume"	".15"
+		"pitch"		"100"
+		"wave"		"ambient/lighthum.wav"
+	}
+	
+	"playlooping"
+	{  
+		"volume"	".2"
+		"pitch"		"100"
+		"wave"		"ambient/mvm_warehouse/warehouse_outdoors.wav"
+	}
+	
+	"playlooping" {
+		"volume"	"0.5"
+		"pitch"		"100"
+		"wave"		"ambient/dm_wiseau/distant_traffic.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"		".2"
+		"pitch"			"100"
+		"soundlevel"		"SNDLVL_NORM"
+		"attenuation"		"0.25"
+		"wave"		"ambient\dm_mannhattan\mannhattan_rain_outdoor.wav"
+	}
+	
+	"playrandom"
+	{
+		"time"		"30,90"
+		"volume"	"0.8"
+		"pitch"		"95,105"
+		"rndwave"
+		{
+				"wave"		"ambient/dm_wiseau/forklift01.wav"
+				"wave"		"ambient/dm_wiseau/forklift02.wav"
+				"wave"		"ambient/dm_wiseau/forklift03.wav"
+				"wave"		"ambient/dm_wiseau/forklift04.wav"
+				"wave"		"ambient/dm_wiseau/truck_reverse.wav"
+				"wave"		"ambient/dm_wiseau/truck01.wav"
+				"wave"		"ambient/dm_wiseau/truck02.wav"
+				"wave"		"ambient/dm_wiseau/truck03.wav"
+		}
+	}
+	
+	"playrandom"
+	{	
+		"time"			"8, 10"
+		"volume"		"0.35"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_90dB"
+		"position"		"4"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_03.mp3"
+		}	
+	}
+	
+	"playrandom"
+	{
+		"time"			"4, 9"
+		"volume"		"0.35"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"1"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_06.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_07.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"		
+		}
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.45"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position" 		"6"
+		"wave"			"ambient/mvm_warehouse/warehouse_city.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.35"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position"		"7"
+		"wave"			"ambient/mvm_warehouse/warehouse_harbor.wav"	
+	}
+}
+
+
+"Mannhattan.outside"
+{
+
+	"dsp"	"1"
+	
+	"playlooping"
+	{  
+		"volume"	".3"
+		"pitch"		"100"
+		"wave"		"ambient/mvm_warehouse/warehouse_outdoors.wav"
+	}
+	
+	
+	"playlooping"
+	{
+		"volume"	".3"
+		"pitch"		"100"
+		"wave"		"ambient\dm_mannhattan\mannhattan_rain_outdoor.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"	"0.6"
+		"pitch"		"100"
+		"wave"		"ambient/rain.wav"
+	}
+	
+	"playrandom"
+	{
+		"time"		"30,90"
+		"volume"	"1"
+		"pitch"		"95,105"
+		"rndwave"
+		{
+			"wave"		"ambient/dm_wiseau/forklift01.wav"
+			"wave"		"ambient/dm_wiseau/forklift02.wav"
+			"wave"		"ambient/dm_wiseau/forklift03.wav"
+			"wave"		"ambient/dm_wiseau/forklift04.wav"
+			"wave"		"ambient/dm_wiseau/truck_reverse.wav"
+			"wave"		"ambient/dm_wiseau/truck01.wav"
+			"wave"		"ambient/dm_wiseau/truck02.wav"
+			"wave"		"ambient/dm_wiseau/truck03.wav"
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"10, 20"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"1"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_06.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_07.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"
+			"wave"		"ambient/dm_mannhattan/police_siren.wav"				
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"2, 8"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"2"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"
+			"wave"		"ambient/dm_wiseau/roadrage.wav"
+		}
+	}
+	
+	"playrandom"
+	{	
+		"time"			"9, 13"
+		"volume"		"0.6"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_90dB"
+		"position"		"3"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_03.mp3"
+		}	
+	}
+	
+	"playrandom"
+	{	
+		"time"			"8, 10"
+		"volume"		"0.6"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_90dB"
+		"position"		"4"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_03.mp3"
+		}	
+	}
+	
+	"playrandom"
+	{	
+		"time"			"10, 26"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_100dB"
+		"position"		"5"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/ship_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/ship_horn_02.mp3"
+		}
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.6"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position" 		"6"
+		"wave"			"ambient/mvm_warehouse/warehouse_city.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.6"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position"		"7"
+		"wave"			"ambient/mvm_warehouse/warehouse_harbor.wav"	
+	}
+	
+	"playrandom"
+	{	
+		"time"			"10, 22"
+		"volume"		"0.8"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_100dB"
+		"position"		"0"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/train_01.mp3"	
+			"wave"		"ambient_mp3/mvm_warehouse/train_02.mp3"	
+			"wave"		"ambient_mp3/mvm_warehouse/train_03.mp3"	
+			"wave" 		"ambient_mp3/cp_harbor/train_1shot_04.mp3"
+			"wave"		"ambient/dm_wiseau/train01.wav"
+			"wave"		"ambient/dm_wiseau/train02.wav"
+		}
+	}
+}
+
+"Mannhattan.inside_warehouse"
+{
+	"dsp"	"25"
+	
+	"playlooping"
+	{  
+		"volume"	".5"
+		"pitch"		"100"
+		"wave"		"ambient/mvm_warehouse/warehouse_indoors.wav"
+	}
+	
+	"playlooping" {
+		"volume"	"0.3"
+		"pitch"		"100"
+		"wave"		"ambient/dm_wiseau/distant_traffic.wav"
+	}
+	
+	"playrandom" {
+		"time"		"30,90"
+		"volume"	"0.8"
+		"pitch"		"95,105"
+		"rndwave"
+		{
+				"wave"		"ambient/dm_wiseau/forklift01.wav"
+				"wave"		"ambient/dm_wiseau/forklift02.wav"
+				"wave"		"ambient/dm_wiseau/forklift03.wav"
+				"wave"		"ambient/dm_wiseau/forklift04.wav"
+				"wave"		"ambient/dm_wiseau/truck_reverse.wav"
+				"wave"		"ambient/dm_wiseau/truck01.wav"
+				"wave"		"ambient/dm_wiseau/truck02.wav"
+				"wave"		"ambient/dm_wiseau/truck03.wav"
+				"wave"		"ambient/dm_wiseau/metal_crash01.wav"
+				"wave"		"ambient/dm_wiseau/metal_crash02.wav"
+				"wave"		"ambient/dm_wiseau/metal_crash03.wav"
+		}
+	}
+	
+	"playrandom"
+	{	
+		"time"			"8, 12"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position"		"0"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/seagull_03.mp3"
+		}	
+	}
+	
+	"playrandom"
+	{
+		"time"			"4, 10"
+		"volume"		"0.45"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"1"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"	
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"3, 9"
+		"volume"		"0.45"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"2"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+		}
+	}
+
+	"playrandom"
+	{
+		"time"			"4, 11"
+		"volume"		"0.55"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"3"
+		"rndwave"
+		{
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_06.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_07.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+			"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"		
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"5, 10"
+		"volume"		"0.55"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"4"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"
+		}
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.5"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position" 		"5"
+		"wave"			"ambient/mvm_warehouse/warehouse_city.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.5"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position"		"6"
+		"wave"			"ambient/mvm_warehouse/warehouse_harbor.wav"	
+	}
+
+}
+
+
+"Mannhattan.inside_boilers"
+{
+	"dsp"	"17"
+	
+	"playlooping"
+	{
+		"volume"	".4"
+		"pitch"		"100"
+		"wave"		"ambient/indoors.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.85"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_85dB"
+		"position"  	"0"
+		"wave"			"ambient/boiler_01.wav"
+	}
+	
+	"playlooping"
+	{  
+		"volume"	"0.2"
+		"pitch"		"100"
+		"wave"		"ambient/mvm_warehouse/warehouse_outdoors.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"	".2"
+		"pitch"		"100"
+		"wave"		"ambient/waterfallinside.wav"
+	}
+	
+	"playlooping" {
+		"volume"	"0.2"
+		"pitch"		"100"
+		"wave"		"ambient/dm_wiseau/distant_traffic.wav"
+	}
+	
+	"playrandom" {
+		"time"		"30,90"
+		"volume"	"0.8"
+		"pitch"		"95,105"
+		"rndwave"
+		{
+				"wave"		"ambient/dm_wiseau/forklift01.wav"
+				"wave"		"ambient/dm_wiseau/forklift02.wav"
+				"wave"		"ambient/dm_wiseau/forklift03.wav"
+				"wave"		"ambient/dm_wiseau/forklift04.wav"
+				"wave"		"ambient/dm_wiseau/truck_reverse.wav"
+				"wave"		"ambient/dm_wiseau/truck01.wav"
+				"wave"		"ambient/dm_wiseau/truck02.wav"
+				"wave"		"ambient/dm_wiseau/truck03.wav"
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"3, 9"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"1"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_06.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_07.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"		
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"2, 8"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"2"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"
+		}
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.45"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position" 		"6"
+		"wave"			"ambient/mvm_warehouse/warehouse_city.wav"
+	}
+}
+
+"Mannhattan.inside_attic"
+{
+	"dsp"	"9"
+
+	"playlooping"
+	{
+		"volume"	"1"
+		"pitch"		"100"
+		"wave"		"ambient/dm_wiseau/storage.wav"
+	}
+
+	"playlooping" {
+		"volume"		".25"
+		"pitch"			"100"
+		"wave"			"ambient/lair/light_hum3.wav"
+	}
+
+	"playrandom" {
+		"time"		"8,14"
+		"volume"	"0.55"
+		"pitch"		"95,105"
+		"rndwave" {
+			"wave"		"ambient/dm_wiseau/dust.wav"
+			"wave"		"ambient/dm_wiseau/wood_creak01.wav"
+			"wave"		"ambient/dm_wiseau/wood_creak02.wav"
+			"wave"		"ambient/dm_wiseau/wood_creak03.wav"
+			"wave"		"ambient/dm_wiseau/wood_creak04.wav"
+			"wave"		"ambient/dm_wiseau/light_buzz01.wav"
+			"wave"		"ambient/dm_wiseau/light_buzz02.wav"
+			"wave"		"ambient/dm_wiseau/light_buzz03.wav"
+		}
+	}
+
+	"playrandom" {
+		"time"		"120,130"
+		"position"	"0"
+		"volume"	"0.85"
+		"soundlevel"	"SNDLVL_70dB"
+		"pitch"		"100"
+		"rndwave"
+		{
+               	"wave"        "ambient/transmissions/mannhattan_radio_music01.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio_music02.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio_music03.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio_music04.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio01.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio02.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio03.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio04.wav"
+               	"wave"        "ambient/transmissions/mannhattan_radio05.wav"
+		}
+	}
+	
+	"playlooping" {
+		"volume"		".25"
+		"pitch"			"100"
+		"position"		"1"
+		"soundlevel"		"SNDLVL_NORM"
+		"attenuation"		"0.25"
+		"wave"		"ambient\dm_mannhattan\mannhattan_rain_outdoor.wav"
+	}
+
+	"playlooping" {
+		"volume"	"0.2"
+		"pitch"		"100"
+		"wave"		"ambient/dm_wiseau/distant_traffic.wav"
+	}
+	
+	"playlooping"
+	{
+		"volume"	".4"
+		"pitch"		"100"
+		"wave"		"ambient/indoors.wav"
+	}
+
+	"playlooping"
+	{  
+		"volume"	"0.2"
+		"pitch"		"100"
+		"wave"		"ambient/mvm_warehouse/warehouse_outdoors.wav"
+	}
+	
+	"playrandom" {
+		"time"		"30,90"
+		"volume"	"0.8"
+		"pitch"		"95,105"
+		"rndwave"
+		{
+				"wave"		"ambient/dm_wiseau/forklift01.wav"
+				"wave"		"ambient/dm_wiseau/forklift02.wav"
+				"wave"		"ambient/dm_wiseau/forklift03.wav"
+				"wave"		"ambient/dm_wiseau/forklift04.wav"
+				"wave"		"ambient/dm_wiseau/truck_reverse.wav"
+				"wave"		"ambient/dm_wiseau/truck01.wav"
+				"wave"		"ambient/dm_wiseau/truck02.wav"
+				"wave"		"ambient/dm_wiseau/truck03.wav"
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"3, 9"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"1"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_06.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_07.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"		
+		}
+	}
+	
+	"playrandom"
+	{
+		"time"			"2, 8"
+		"volume"		"0.5"
+		"pitch"			"100"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position"  	"2"
+		"rndwave"
+		{
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_horn_05.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_01.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_02.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_03.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_04.mp3"
+				"wave"		"ambient_mp3/mvm_warehouse/car_passby_05.mp3"
+		}
+	}
+	
+	"playlooping"
+	{
+		"volume"		"0.45"
+		"soundlevel" 	"SNDLVL_95dB"
+		"position" 		"6"
+		"wave"			"ambient/mvm_warehouse/warehouse_city.wav"
+	}
+}

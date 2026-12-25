@@ -1,0 +1,17 @@
+"UnlitGeneric"
+{
+	"$baseTexture" "nature/underworld_lava001_nukageslime"
+	"$surfaceprop"	"water"
+	"$model" "1"
+	"$translucent" "1"
+	"%keywords" "tf,lava"
+	"Proxies"
+	{
+		"TextureScroll"
+		{
+			"texturescrollvar" "$basetexturetransform"
+			"texturescrollrate" -.45
+			"texturescrollangle" 90
+		}
+	}
+}

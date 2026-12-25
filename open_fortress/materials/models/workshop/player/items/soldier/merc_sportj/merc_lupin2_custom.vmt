@@ -1,0 +1,9 @@
+"Patch"
+{
+	include "materials/models/workshop/player/items/soldier/merc_sportj/merc_sportj_custom.vmt"
+
+	replace
+	{
+		"$basetexture"		"models/workshop/player/items/soldier/merc_sportj/merc_lupin2"
+	}
+}

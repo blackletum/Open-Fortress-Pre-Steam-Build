@@ -1,0 +1,48 @@
+"MapData"
+{
+	"dm_weapon_spawner"
+	{
+		"0" // rocket launcher
+		{
+		}
+		"1" // shotgun on mid
+		{
+		}
+		"2" // tommy on mid
+		{
+		}
+		"3" // ar in boiler room
+		{
+		}
+		"4" // nades in shack
+		{
+		}
+		"5" // flamethrower
+		{
+		}
+		"6" // tommy by flamethrower
+		{
+		}
+		"7" // ssg
+		{
+		}
+		"8" // ar below ssg
+		{
+		}
+		"9" // nails below ssg
+		{
+		}
+		"10" // revolver in lorry room
+		{
+		}
+		"11" // dynamite in lorry room
+		{
+		}
+		"12" // vents shotgun
+		{
+		}
+		"100" // quad launcher
+		{
+		}
+	}
+}

@@ -1,0 +1,10 @@
+"VertexLitGeneric"
+{
+	"$baseTexture" "models\props_casino\poker_chip_purple"
+
+	"$basemapalphaphongmask" 1
+	"$phong"	"1"
+	"$phongboost"	".5"
+	"$phongexponent"	"50"
+	"$phongfresnelranges"	"[4 1 2]"
+}

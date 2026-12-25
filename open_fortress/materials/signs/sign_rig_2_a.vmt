@@ -1,0 +1,7 @@
+"LightmappedGeneric"
+{
+	"$basetexture" "signs/sign_rig_2_a"
+	"$translucent" 1
+//	"$color" "[22 20 20]"
+	"%keywords" "tf"
+}

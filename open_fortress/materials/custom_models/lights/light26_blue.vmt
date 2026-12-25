@@ -1,0 +1,12 @@
+"VertexLitGeneric"
+{
+	"$basetexture" "custom_models/lights/light26_blue"
+	"$selfillum" "0"
+	"$surfaceprop" "plastic"
+	"$phong" "1"
+	"$phongexponent" "25"
+	"$phongboost" ".125"	
+	"$phongfresnelranges"	"[2 1 .8]"
+	"$halflambert" "0"
+	"$basemapalphaphongmask" "0"
+}

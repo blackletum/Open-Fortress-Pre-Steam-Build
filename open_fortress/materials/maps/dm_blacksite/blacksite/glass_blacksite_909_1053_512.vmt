@@ -1,0 +1,8 @@
+"patch"
+{
+	"include"		"materials/BLACKSITE/GLASS_BLACKSITE.vmt"
+	"replace"
+	{
+		"$envmap"		"maps/dm_blacksite/c909_1053_512"
+	}
+}

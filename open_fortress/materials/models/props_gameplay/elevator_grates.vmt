@@ -1,0 +1,6 @@
+"VertexLitGeneric"
+{
+	"$basetexture"	"models/props_gameplay/elevator_grates"
+     "$nocull" 1
+	"$alphatest" 1
+}

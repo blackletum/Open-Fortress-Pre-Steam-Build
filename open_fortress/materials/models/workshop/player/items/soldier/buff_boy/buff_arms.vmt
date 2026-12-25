@@ -1,0 +1,19 @@
+"Patch"
+{
+	include "materials/models/player/items/cosmetic_base.vmt"
+
+	insert
+	{	
+		"$basetexture"		"models/workshop/player/items/soldier/buff_boy/buff_arms"
+		"$bumpmap"		"models/workshop/player/items/soldier/buff_boy/buff_arms_n"
+		"$phong"		"1"
+		"$phongexponent"		"24.000000"
+		"$phongboost"		"0.200000"
+		"$phongfresnelranges"		"[.25 .5 1]"
+		"$rimlight"		"1"
+		"$rimlightexponent"		"4"
+		"$rimlightboost"		"2"
+		"$bumpmapalphaphongmask"		"1"
+	}
+}
+
